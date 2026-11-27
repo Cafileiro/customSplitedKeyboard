@@ -1,0 +1,470 @@
+(pcb "/home/rafael/Documentos/github/Teclado_Custom/rigth_part/temp-freerouting.dsn"
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "10.0.8")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (boundary
+      (path pcb 0  202089 -42862.5  202089 -111919  128270 -111919  92551.2 -150019
+            69720 -124904  69720 -124844  69720 -109444  69640 -41003.8
+            93480 -41003.8  97850 -37293.8  127479 -37303.8  135414 -30956.2
+            168751 -30956.2  202089 -42862.5)
+    )
+    (via "Via[0-1]_600:300_um")
+    (rule
+      (width 200)
+      (clearance 200)
+      (clearance 50 (type smd_smd))
+    )
+  )
+  (placement
+    (component PCM_Kiboar_USBC:2169900001
+      (place J1 73990 -111443.75 front -90 (PN "USB-C_216990-0001"))
+    )
+    (component Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB
+      (place SW1 190500 -52387.5 front 0 (PN Switch))
+      (place SW3 152400 -38100 front 0 (PN Switch))
+      (place SW2 171450 -42862.5 front 0 (PN Switch))
+      (place SW4 190500 -71437.5 front 0 (PN Switch))
+      (place SW5 171450 -64293.75 front 0 (PN Switch))
+      (place SW11 133350 -64293.75 front 0 (PN Switch))
+      (place SW10 133350 -45243.75 front 0 (PN Switch))
+      (place SW15 114300 -83343.75 front 0 (PN Switch))
+      (place SW14 114300 -64293.75 front 0 (PN Switch))
+      (place SW13 114300 -45243.75 front 0 (PN Switch))
+      (place SW6 152400 -57150 front 0 (PN Switch))
+      (place SW7 190500 -90487.5 front 0 (PN Switch))
+      (place SW8 171450 -83343.75 front 0 (PN Switch))
+      (place SW12 133350 -83343.75 front 0 (PN Switch))
+      (place SW9 152400 -76200 front 0 (PN Switch))
+    )
+    (component "PCM_Kiboar_Diode:Diode_DO-35"
+      (place D8 178276.25 -94297.5 front 90 (PN Diode))
+      (place D6 159226.25 -68103.75 front 90 (PN Diode))
+      (place D9 159226.25 -87153.75 front 90 (PN Diode))
+      (place D14 121126.25 -75247.5 front 90 (PN Diode))
+      (place D11 140176.25 -75247.5 front 90 (PN Diode))
+      (place D4 197326.25 -82391.25 front 90 (PN Diode))
+      (place D10 140176.25 -57150 front 90 (PN Diode))
+      (place D12 140176.25 -94297.5 front 90 (PN Diode))
+      (place D2 178276.25 -53816.25 front 90 (PN Diode))
+      (place D7 197326.25 -102393.75 front 90 (PN Diode))
+      (place D15 121126.25 -94297.5 front 90 (PN Diode))
+      (place D5 178276.25 -75247.5 front 90 (PN Diode))
+      (place D13 121126.25 -56197.5 front 90 (PN Diode))
+      (place D1 197326.25 -63341.25 front 90 (PN Diode))
+      (place D3 159226.25 -49053.75 front 90 (PN Diode))
+    )
+    (component "PCM_Kiboar_Diode:Diode_DO-35::1"
+      (place D17 88101.577 -113987.174 front -135 (PN Diode))
+      (place D16 102389.077 -99699.673 front -135 (PN Diode))
+    )
+    (component Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB::1
+      (place SW17 95187.446 -124398.452 front -45 (PN Switch))
+      (place SW16 108649.446 -110891.324 front -45 (PN Switch))
+    )
+    (component "PCM_Kiboar_DevBoard:RP2040-LCD-0.96 Wavesharekicad_mod"
+      (place U1 81066.4 -68403.65 front 0 (PN "MCU_RP2040-PLUS-WAVESHARE"))
+    )
+  )
+  (library
+    (image PCM_Kiboar_USBC:2169900001
+      (outline (polygon signal 0  8190 5170  8190 -3620  -8190 -3620  -8190 5170))
+      (outline (path signal 100  -4470 -3625  -4470 2875))
+      (outline (path signal 100  4470 -3625  -4470 -3625))
+      (outline (path signal 100  -4470 2875  4470 2875))
+      (outline (path signal 100  4470 2875  4470 -3625))
+      (pin Rect[T]Pad_300.000000x1100.000000_um A1 -3350 3625)
+      (pin Rect[T]Pad_300.000000x1100.000000_um A4 -2550 3625)
+      (pin Rect[T]Pad_300.000000x1100.000000_um A5 -1250 3625)
+      (pin Rect[T]Pad_300.000000x1100.000000_um A6 -250 3625)
+      (pin Rect[T]Pad_300.000000x1100.000000_um A7 250 3625)
+      (pin Rect[T]Pad_300.000000x1100.000000_um A8 1250 3625)
+      (pin Rect[T]Pad_300.000000x1100.000000_um A9 2550 3625)
+      (pin Rect[T]Pad_300.000000x1100.000000_um A12 3350 3625)
+      (pin Rect[T]Pad_300.000000x1100.000000_um B1 3050 3625)
+      (pin Rect[T]Pad_300.000000x1100.000000_um B4 2250 3625)
+      (pin Rect[T]Pad_300.000000x1100.000000_um B5 1750 3625)
+      (pin Rect[T]Pad_300.000000x1100.000000_um B6 750 3625)
+      (pin Rect[T]Pad_300.000000x1100.000000_um B7 -750 3625)
+      (pin Rect[T]Pad_300.000000x1100.000000_um B8 -1750 3625)
+      (pin Rect[T]Pad_300.000000x1100.000000_um B9 -2250 3625)
+      (pin Rect[T]Pad_300.000000x1100.000000_um B12 -3050 3625)
+      (pin Oval[A]Pad_1200.000000x2250.000000_um (rotate 180) S1 -5600 -1440)
+      (pin Oval[A]Pad_1200.000000x2250.000000_um (rotate 180) S1@1 -5590 2560)
+      (pin Oval[A]Pad_1200.000000x2250.000000_um (rotate 180) S1@2 5590 2530)
+      (pin Oval[A]Pad_1200.000000x2250.000000_um (rotate 180) S1@3 5600 -1470)
+    )
+    (image Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB
+      (outline (polygon signal 0  4055 -11675  -9135 -11675  -9135 1515  4055 1515))
+      (outline (path signal 120  -9525 1905  4445 1905))
+      (outline (path signal 120  -9525 -12065  -9525 1905))
+      (outline (path signal 120  4445 1905  4445 -12065))
+      (outline (path signal 120  4445 -12065  -9525 -12065))
+      (outline (path signal 150  -12065 4445  6985 4445))
+      (outline (path signal 150  -12065 -14605  -12065 4445))
+      (outline (path signal 150  6985 4445  6985 -14605))
+      (outline (path signal 150  6985 -14605  -12065 -14605))
+      (outline (path signal 100  -8890 1270  3810 1270))
+      (outline (path signal 100  -8890 -11430  -8890 1270))
+      (outline (path signal 100  3810 1270  3810 -11430))
+      (outline (path signal 100  3810 -11430  -8890 -11430))
+      (pin Round[A]Pad_2200.000000_um 1 0 0)
+      (pin Round[A]Pad_2200.000000_um 2 -6350 -2540)
+      (keepout "" (circle F.Cu 2200 -7620 -5080))
+      (keepout "" (circle B.Cu 2200 -7620 -5080))
+      (keepout "" (circle F.Cu 4500 -2540 -5080))
+      (keepout "" (circle B.Cu 4500 -2540 -5080))
+      (keepout "" (circle F.Cu 2200 2540 -5080))
+      (keepout "" (circle B.Cu 2200 2540 -5080))
+    )
+    (image "PCM_Kiboar_Diode:Diode_DO-35"
+      (outline (polygon signal 0  -1045 -1245  -1045 1245  8665 1245  8665 -1245))
+      (outline (path signal 100  3460 550  3460 -550))
+      (outline (path signal 100  4060 400  4060 -400))
+      (outline (path signal 100  4060 0  4560 0))
+      (outline (path signal 100  3460 0  4060 400))
+      (outline (path signal 100  3060 0  3460 0))
+      (outline (path signal 100  4060 -400  3460 0))
+      (pin Rect[A]Pad_1600.000000x1600.000000_um 1 0 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 2 7620 0)
+    )
+    (image "PCM_Kiboar_Diode:Diode_DO-35::1"
+      (outline (polygon signal 0  -1045 1245  8665 1245  8665 -1245  -1045 -1245))
+      (outline (path signal 100  4060 -400  3460 0))
+      (outline (path signal 100  4060 0  4560 0))
+      (outline (path signal 100  4060 400  4060 -400))
+      (outline (path signal 100  3460 0  4060 400))
+      (outline (path signal 100  3060 0  3460 0))
+      (outline (path signal 100  3460 550  3460 -550))
+      (pin Rect[A]Pad_1600.000000x1600.000000_um 1 0 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 2 7620 0)
+    )
+    (image Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB::1
+      (outline (polygon signal 0  4055 1515  4055 -11675  -9135 -11675  -9135 1515))
+      (outline (path signal 120  -9525 -12065  -9525 1905))
+      (outline (path signal 120  -9525 1905  4445 1905))
+      (outline (path signal 120  4445 -12065  -9525 -12065))
+      (outline (path signal 120  4445 1905  4445 -12065))
+      (outline (path signal 150  -12065 -14605  -12065 4445))
+      (outline (path signal 150  -12065 4445  6985 4445))
+      (outline (path signal 150  6985 -14605  -12065 -14605))
+      (outline (path signal 150  6985 4445  6985 -14605))
+      (outline (path signal 100  -8890 -11430  -8890 1270))
+      (outline (path signal 100  -8890 1270  3810 1270))
+      (outline (path signal 100  3810 -11430  -8890 -11430))
+      (outline (path signal 100  3810 1270  3810 -11430))
+      (pin Round[A]Pad_2200.000000_um 1 0 0)
+      (pin Round[A]Pad_2200.000000_um 2 -6350 -2540)
+      (keepout "" (circle F.Cu 2200 -7620 -5080))
+      (keepout "" (circle B.Cu 2200 -7620 -5080))
+      (keepout "" (circle F.Cu 4500 -2540 -5080))
+      (keepout "" (circle B.Cu 4500 -2540 -5080))
+      (keepout "" (circle F.Cu 2200 2540 -5080))
+      (keepout "" (circle B.Cu 2200 2540 -5080))
+    )
+    (image "PCM_Kiboar_DevBoard:RP2040-LCD-0.96 Wavesharekicad_mod"
+      (outline (polygon signal 0  10745 -25845  -10745 -25845  -10745 27095  10745 27095))
+      (outline (path signal 254  -10500 25416.4  -10500 -25583.5))
+      (outline (path signal 254  -10500 -25583.5  -9400 -25583.5))
+      (outline (path signal 254  -10500 -25583.5  10500 -25583.5))
+      (outline (path signal 254  -6750 11566.5  -6750 -16433.5))
+      (outline (path signal 254  -6750 -16433.5  6750 -16433.5))
+      (outline (path signal 254  -4475 26826.4  4475 26826.4))
+      (outline (path signal 254  -4475 25416.4  -10500 25416.4))
+      (outline (path signal 254  -4475 19386.4  -4475 26826.4))
+      (outline (path signal 254  -3900 -21383.5  3900 -21383.5))
+      (outline (path signal 254  -3900 -25583.5  -3900 -21383.5))
+      (outline (path signal 254  3900 -21383.5  3900 -25583.5))
+      (outline (path signal 254  4475 26826.4  4475 19386.4))
+      (outline (path signal 254  4475 19386.4  -4475 19386.4))
+      (outline (path signal 254  6750 11566.5  -6750 11566.5))
+      (outline (path signal 254  6750 -16433.5  6750 11566.5))
+      (outline (path signal 254  10500 25416.4  4475 25416.4))
+      (outline (path signal 254  10500 -25583.5  10500 25416.4))
+      (outline (path signal 254  10500 -25583.5  10500 -24483.5))
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 1 -9046.5 24129.9)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 2 -9046.5 21589.9)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 3 -9046.5 19049.9)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 4 -9046.5 16509.9)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 5 -9046.5 13969.9)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 6 -9046.5 11429.9)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 7 -9046.5 8889.9)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 8 -9046.5 6349.9)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 9 -9046.5 3809.9)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 10 -9046.5 1269.9)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 11 -9046.5 -1270.1)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 12 -9046.5 -3810.1)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 13 -9046.5 -6350.1)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 14 -9046.5 -8890.1)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 15 -9046.5 -11430.1)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 16 -9046.5 -13970.1)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 17 -9046.5 -16510.1)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 18 -9046.5 -19050.1)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 19 -9046.5 -21590.1)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 20 -9046.5 -24130.1)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 21 9046.4 -24130.1)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 22 9046.4 -21590.1)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 23 9046.4 -19050.1)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 24 9046.4 -16510.1)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 25 9046.4 -13970.1)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 26 9046.4 -11430.1)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 27 9046.4 -8890.1)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 28 9046.4 -6350.1)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 29 9046.4 -3810.1)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 30 9046.4 -1270.1)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 31 9046.4 1269.9)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 32 9046.4 3809.9)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 33 9046.4 6349.9)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 34 9046.4 8889.9)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 35 9046.4 11429.9)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 36 9046.4 13969.9)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 37 9046.4 16509.9)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 38 9046.4 19049.9)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 39 9046.4 21589.9)
+      (pin Oval[A]Pad_1524.000000x1524.000000_um 40 9017 24116.5)
+    )
+    (padstack Round[A]Pad_2200.000000_um
+      (shape (circle F.Cu 2200))
+      (shape (circle B.Cu 2200))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_1200.000000x2250.000000_um
+      (shape (path F.Cu 1200  0 -525  0 525))
+      (shape (path B.Cu 1200  0 -525  0 525))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_1524.000000x1524.000000_um
+      (shape (path F.Cu 1524  0 0  0 0))
+      (shape (path B.Cu 1524  0 0  0 0))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_1600.000000x1600.000000_um
+      (shape (path F.Cu 1600  0 0  0 0))
+      (shape (path B.Cu 1600  0 0  0 0))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_300.000000x1100.000000_um
+      (shape (rect F.Cu -150 -550 150 550))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_1600.000000x1600.000000_um
+      (shape (rect F.Cu -800 -800 800 800))
+      (shape (rect B.Cu -800 -800 800 800))
+      (attach off)
+    )
+    (padstack "Via[0-1]_600:300_um"
+      (shape (circle F.Cu 600))
+      (shape (circle B.Cu 600))
+      (attach off)
+    )
+  )
+  (network
+    (net "Net-(D3-A)"
+      (pins SW3-2 D3-2)
+    )
+    (net "Net-(U1-GP18)"
+      (pins SW3-1 U1-24 SW6-1 SW9-1)
+    )
+    (net "Net-(D11-K)"
+      (pins D6-1 D14-1 U1-5 D11-1 D4-1 D5-1)
+    )
+    (net "Net-(D4-A)"
+      (pins SW4-2 D4-2)
+    )
+    (net "Net-(U1-GP20)"
+      (pins SW17-1 U1-26 SW15-1 SW16-1 SW14-1 SW13-1)
+    )
+    (net "Net-(D14-A)"
+      (pins D14-2 SW14-2)
+    )
+    (net "Net-(U1-GP16)"
+      (pins SW1-1 SW4-1 U1-21 SW7-1)
+    )
+    (net "Net-(D7-A)"
+      (pins D7-2 SW7-2)
+    )
+    (net "Net-(D1-K)"
+      (pins U1-4 D10-1 D2-1 D13-1 D1-1 D3-1)
+    )
+    (net "Net-(D10-A)"
+      (pins D10-2 SW10-2)
+    )
+    (net "Net-(D12-K)"
+      (pins D8-1 D9-1 U1-6 D12-1 D7-1 D15-1)
+    )
+    (net "Net-(D12-A)"
+      (pins D12-2 SW12-2)
+    )
+    (net "Net-(D8-A)"
+      (pins D8-2 SW8-2)
+    )
+    (net "Net-(D1-A)"
+      (pins SW1-2 D1-2)
+    )
+    (net "Net-(D17-A)"
+      (pins D17-2 SW17-2)
+    )
+    (net "Net-(U1-GP19)"
+      (pins U1-25 SW11-1 SW10-1 SW12-1)
+    )
+    (net "Net-(D11-A)"
+      (pins D11-2 SW11-2)
+    )
+    (net "Net-(U1-GP17)"
+      (pins SW2-1 SW5-1 U1-22 SW8-1)
+    )
+    (net "Net-(D9-A)"
+      (pins D9-2 SW9-2)
+    )
+    (net "Net-(J1-GND_1)"
+      (pins J1-A1 J1-A12 J1-B1 J1-B12 U1-3 U1-8 U1-13 U1-18 U1-23 U1-28 U1-33 U1-38)
+    )
+    (net "Net-(J1-VBUS_1)"
+      (pins J1-A4 J1-A9 J1-B4 J1-B9 U1-39)
+    )
+    (net "unconnected-(J1-CC1-PadA5)"
+      (pins J1-A5)
+    )
+    (net "Net-(J1-DN1)"
+      (pins J1-A6 J1-A7 J1-B6 J1-B7 U1-2)
+    )
+    (net "unconnected-(J1-SBU1-PadA8)"
+      (pins J1-A8)
+    )
+    (net "unconnected-(J1-CC2-PadB5)"
+      (pins J1-B5)
+    )
+    (net "unconnected-(J1-SBU2-PadB8)"
+      (pins J1-B8)
+    )
+    (net "Net-(D5-A)"
+      (pins SW5-2 D5-2)
+    )
+    (net "Net-(D16-K)"
+      (pins U1-7 D16-1)
+    )
+    (net "Net-(D16-A)"
+      (pins SW16-2 D16-2)
+    )
+    (net "Net-(D17-K)"
+      (pins D17-1 U1-9)
+    )
+    (net "Net-(D13-A)"
+      (pins D13-2 SW13-2)
+    )
+    (net "Net-(D2-A)"
+      (pins SW2-2 D2-2)
+    )
+    (net "Net-(D6-A)"
+      (pins D6-2 SW6-2)
+    )
+    (net "Net-(D15-A)"
+      (pins SW15-2 D15-2)
+    )
+    (net "unconnected-(U1-GP0-Pad1)"
+      (pins U1-1)
+    )
+    (net "unconnected-(U1-GP7-Pad10)"
+      (pins U1-10)
+    )
+    (net "unconnected-(U1-GP8-Pad11)"
+      (pins U1-11)
+    )
+    (net "unconnected-(U1-GP9-Pad12)"
+      (pins U1-12)
+    )
+    (net "unconnected-(U1-GP10-Pad14)"
+      (pins U1-14)
+    )
+    (net "unconnected-(U1-GP11-Pad15)"
+      (pins U1-15)
+    )
+    (net "unconnected-(U1-GP12-Pad16)"
+      (pins U1-16)
+    )
+    (net "unconnected-(U1-GP13-Pad17)"
+      (pins U1-17)
+    )
+    (net "unconnected-(U1-GP14-Pad19)"
+      (pins U1-19)
+    )
+    (net "unconnected-(U1-GP15-Pad20)"
+      (pins U1-20)
+    )
+    (net "unconnected-(U1-GP21-Pad27)"
+      (pins U1-27)
+    )
+    (net "unconnected-(U1-GP22-Pad29)"
+      (pins U1-29)
+    )
+    (net "unconnected-(U1-RUN-Pad30)"
+      (pins U1-30)
+    )
+    (net "unconnected-(U1-GP26-Pad31)"
+      (pins U1-31)
+    )
+    (net "unconnected-(U1-GP27-Pad32)"
+      (pins U1-32)
+    )
+    (net "unconnected-(U1-GP28-Pad34)"
+      (pins U1-34)
+    )
+    (net "unconnected-(U1-ADC_VREF-Pad35)"
+      (pins U1-35)
+    )
+    (net "unconnected-(U1-3V3(OUT)-Pad36)"
+      (pins U1-36)
+    )
+    (net "unconnected-(U1-3V3_EN-Pad37)"
+      (pins U1-37)
+    )
+    (net "unconnected-(U1-VBUS-Pad40)"
+      (pins U1-40)
+    )
+    (class kicad_default "Net-(D1-A)" "Net-(D1-K)" "Net-(D10-A)" "Net-(D11-A)"
+      "Net-(D11-K)" "Net-(D12-A)" "Net-(D12-K)" "Net-(D13-A)" "Net-(D14-A)"
+      "Net-(D15-A)" "Net-(D16-A)" "Net-(D16-K)" "Net-(D17-A)" "Net-(D17-K)"
+      "Net-(D2-A)" "Net-(D3-A)" "Net-(D4-A)" "Net-(D5-A)" "Net-(D6-A)" "Net-(D7-A)"
+      "Net-(D8-A)" "Net-(D9-A)" "Net-(J1-DN1)" "Net-(J1-GND_1)" "Net-(J1-VBUS_1)"
+      "Net-(U1-GP16)" "Net-(U1-GP17)" "Net-(U1-GP18)" "Net-(U1-GP19)" "Net-(U1-GP20)"
+      "unconnected-(J1-CC1-PadA5)" "unconnected-(J1-CC2-PadB5)" "unconnected-(J1-SBU1-PadA8)"
+      "unconnected-(J1-SBU2-PadB8)" "unconnected-(U1-3V3(OUT)-Pad36)" "unconnected-(U1-3V3_EN-Pad37)"
+      "unconnected-(U1-ADC_VREF-Pad35)" "unconnected-(U1-GP0-Pad1)" "unconnected-(U1-GP10-Pad14)"
+      "unconnected-(U1-GP11-Pad15)" "unconnected-(U1-GP12-Pad16)" "unconnected-(U1-GP13-Pad17)"
+      "unconnected-(U1-GP14-Pad19)" "unconnected-(U1-GP15-Pad20)" "unconnected-(U1-GP21-Pad27)"
+      "unconnected-(U1-GP22-Pad29)" "unconnected-(U1-GP26-Pad31)" "unconnected-(U1-GP27-Pad32)"
+      "unconnected-(U1-GP28-Pad34)" "unconnected-(U1-GP7-Pad10)" "unconnected-(U1-GP8-Pad11)"
+      "unconnected-(U1-GP9-Pad12)" "unconnected-(U1-RUN-Pad30)" "unconnected-(U1-VBUS-Pad40)"
+      (circuit
+        (use_via "Via[0-1]_600:300_um")
+      )
+      (rule
+        (width 200)
+        (clearance 200)
+      )
+    )
+  )
+  (wiring
+    (wire (path F.Cu 200  146050 -40640  149990 -36700)(net "Net-(D3-A)")(type route))
+    (wire (path F.Cu 200  154492 -36700  159226 -41433.8)(net "Net-(D3-A)")(type route))
+    (wire (path F.Cu 200  149990 -36700  154492 -36700)(net "Net-(D3-A)")(type route))
+    (wire (path F.Cu 200  152400 -38100  152400 -57150)(net "Net-(U1-GP18)")(type route))
+  )
+)
