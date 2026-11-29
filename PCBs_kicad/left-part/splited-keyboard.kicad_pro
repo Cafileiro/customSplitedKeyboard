@@ -162,7 +162,7 @@
         "min_track_width": 0.2,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.5,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
@@ -680,7 +680,7 @@
         "uuid": "2b3fa48f-04cc-4157-a815-e18f81ecf139"
       }
     ],
-    "used_designators": "D2-18,J1,SW1-18,U1",
+    "used_designators": "D2-20,J1,SW1-20,U1",
     "variants": []
   },
   "sheets": [

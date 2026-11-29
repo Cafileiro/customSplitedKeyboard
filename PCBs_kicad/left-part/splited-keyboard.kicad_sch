@@ -1806,282 +1806,276 @@
 		)
 	)
 	(junction
-		(at 170.18 114.3)
+		(at 204.47 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0394628f-5558-43ad-9991-3a34bba8021d")
 	)
 	(junction
-		(at 119.38 130.81)
+		(at 153.67 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0834a0c7-4e55-459a-8dcc-f0e0be8660dc")
 	)
 	(junction
-		(at 43.18 77.47)
+		(at 77.47 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0c49ecac-9c5c-47d9-9ca8-554a26708123")
 	)
 	(junction
-		(at 170.18 135.89)
+		(at 204.47 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1e15ef07-c488-426f-b0ab-7cc4da0f6711")
 	)
 	(junction
-		(at 125.73 125.73)
+		(at 160.02 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1e625f9f-06b0-4608-9bf8-353c6beb96a0")
 	)
 	(junction
-		(at 72.39 68.58)
+		(at 106.68 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "27b77c5e-a238-4830-8768-d0cf9e0decf5")
 	)
 	(junction
-		(at 72.39 85.09)
+		(at 106.68 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2a86c23a-d913-4d4f-abe8-ab91dfacaadd")
 	)
 	(junction
-		(at 121.92 140.97)
+		(at 156.21 140.97)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2dae5542-0708-4e1f-ba9a-26892ea469a9")
 	)
 	(junction
-		(at 121.92 123.19)
+		(at 68.58 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2efed83f-8e8a-4e85-afb4-a1db2e6441f7")
+	)
+	(junction
+		(at 114.3 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "31c3d9a5-a94a-4c56-aae6-40830759086b")
+	)
+	(junction
+		(at 156.21 123.19)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "33c3b5a8-aea2-4588-ac50-6c84dad6582c")
 	)
 	(junction
-		(at 80.01 60.96)
+		(at 114.3 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3e0e9ffd-1270-4e98-b1fe-ebf5fc889f13")
 	)
 	(junction
-		(at 121.92 114.3)
+		(at 68.58 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "4f50819c-8a37-47e8-806f-f704e76ccba5")
+		(uuid "5091b121-de34-4068-89f7-5e9bc5d4b382")
 	)
 	(junction
-		(at 160.02 146.05)
+		(at 194.31 146.05)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "524e9d87-ad2b-4721-85aa-2d4b5309a3a9")
 	)
 	(junction
-		(at 72.39 102.87)
+		(at 106.68 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5ad66022-312f-4217-b685-f30c37b59780")
 	)
 	(junction
-		(at 62.23 77.47)
+		(at 96.52 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5ccb43d7-3e9e-4ff2-adcc-52c3e765b250")
 	)
 	(junction
-		(at 99.06 95.25)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5e34799b-213c-4a23-b0f4-b567f023f9dd")
-	)
-	(junction
-		(at 24.13 77.47)
+		(at 58.42 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5ed364a7-0edc-4ccc-8534-c6e4b09993f1")
 	)
 	(junction
-		(at 99.06 77.47)
+		(at 133.35 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "63a0a504-aeb6-4671-9cae-f24efc3f4207")
 	)
 	(junction
-		(at 53.34 68.58)
+		(at 87.63 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "65c6d3c2-cf82-413f-80db-809a79dd5f10")
 	)
 	(junction
-		(at 170.18 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "689d5fe8-b674-4823-8923-196acc12d08c")
-	)
-	(junction
-		(at 121.92 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6c5b6c4e-f2f0-4b43-aec0-49a4692834c1")
-	)
-	(junction
-		(at 160.02 140.97)
+		(at 194.31 140.97)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6f983ec7-3ae0-4b7c-9538-5bc3456e51b6")
 	)
 	(junction
-		(at 53.34 85.09)
+		(at 87.63 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "79b64009-d0ec-491d-9dbe-1604e8a0453d")
 	)
 	(junction
-		(at 162.56 125.73)
+		(at 196.85 125.73)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7a7da8b2-4c93-495c-9157-a0f55533931e")
 	)
 	(junction
-		(at 53.34 102.87)
+		(at 87.63 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "812a7ad6-7a49-4ebe-89b4-58797b21571b")
 	)
 	(junction
-		(at 99.06 111.76)
+		(at 68.58 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "817b7de0-00aa-4543-9649-354bd2d2bb3a")
+		(uuid "84cfe70b-9c9f-491c-a7e3-2fb0f4f5a1e3")
 	)
 	(junction
-		(at 160.02 143.51)
+		(at 194.31 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "85e3f843-1c05-4c1c-bb55-c60fa71cb687")
 	)
 	(junction
-		(at 170.18 101.6)
+		(at 143.51 120.65)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8e087e78-05e5-434b-a353-2c18d43ef68f")
+		(uuid "8e37be23-c967-4cea-93f6-e49f82a45ff3")
 	)
 	(junction
-		(at 121.92 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "92139e46-386c-4408-a37a-94e36c3623c9")
-	)
-	(junction
-		(at 90.17 68.58)
+		(at 124.46 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "97071437-9a75-45b4-8e22-9e051b7ca96e")
 	)
 	(junction
-		(at 181.61 118.11)
+		(at 215.9 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9a23353a-bcf9-4d9a-adb3-2cfccd2d8169")
 	)
 	(junction
-		(at 62.23 60.96)
+		(at 96.52 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9b2d5061-a98b-4ef7-b2e6-7e4362c0ef24")
 	)
 	(junction
-		(at 109.22 85.09)
+		(at 143.51 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a96cc73f-8576-4f32-b53c-41f8d4a567cd")
 	)
 	(junction
-		(at 80.01 77.47)
+		(at 114.3 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ac517ea8-ea27-4c07-b1de-dd0694811534")
 	)
 	(junction
-		(at 109.22 68.58)
+		(at 143.51 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "afe67720-de0c-4b9d-bd04-df184ecd73e7")
 	)
 	(junction
-		(at 121.92 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b0746b72-d1d4-429a-ac6c-cf9365eff92f")
-	)
-	(junction
-		(at 119.38 110.49)
+		(at 153.67 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bb63bb8d-bf50-4aa7-8257-60361cb0d810")
 	)
 	(junction
-		(at 109.22 102.87)
+		(at 143.51 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bbfeb551-2554-44b5-b35c-44409156a693")
 	)
 	(junction
-		(at 170.18 88.9)
+		(at 39.37 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "be3569e4-9227-4109-842d-91df7f3b7c4b")
+		(uuid "c0779fd6-c4fb-40f8-87d6-5436b3359b54")
 	)
 	(junction
-		(at 90.17 102.87)
+		(at 133.35 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d4454919-cf48-4faa-8300-a81e8f7e52fc")
+	)
+	(junction
+		(at 124.46 102.87)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d9305fa3-061a-43a3-88a6-7dacc0942061")
 	)
 	(junction
-		(at 125.73 138.43)
+		(at 160.02 138.43)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e1a6e5da-5ffd-442c-9ba1-42680500648c")
 	)
 	(junction
-		(at 43.18 60.96)
+		(at 77.47 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e6ab9291-7eb7-40b7-9531-39675b3581bf")
 	)
 	(junction
-		(at 90.17 85.09)
+		(at 124.46 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f1ce8c41-54f1-4672-a6f1-0c1b8cc85485")
 	)
 	(junction
-		(at 24.13 60.96)
+		(at 58.42 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f40ae314-26e6-46d6-b868-4cef9c231a7d")
 	)
 	(junction
-		(at 99.06 60.96)
+		(at 133.35 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f4c7f38d-0abf-417f-a23c-4f38d730b5b9")
 	)
+	(junction
+		(at 39.37 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fae51400-e2ad-449e-8c68-464498c8969b")
+	)
 	(wire
 		(pts
-			(xy 121.92 76.2) (xy 121.92 88.9)
+			(xy 152.4 87.63) (xy 157.48 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "00974e8c-eb38-4fa4-9dd5-392d5fab5023")
+		(uuid "0236d9d4-4966-4282-858c-3923a6b1ae55")
 	)
 	(wire
 		(pts
-			(xy 160.02 128.27) (xy 162.56 128.27)
+			(xy 194.31 128.27) (xy 196.85 128.27)
 		)
 		(stroke
 			(width 0)
@@ -2091,7 +2085,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 135.89) (xy 170.18 135.89)
+			(xy 194.31 135.89) (xy 204.47 135.89)
 		)
 		(stroke
 			(width 0)
@@ -2101,7 +2095,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 93.98) (xy 157.48 93.98)
+			(xy 226.06 93.98) (xy 191.77 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2111,7 +2105,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 60.96) (xy 80.01 40.64)
+			(xy 114.3 60.96) (xy 114.3 40.64)
 		)
 		(stroke
 			(width 0)
@@ -2121,7 +2115,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 68.58) (xy 124.46 68.58)
+			(xy 143.51 68.58) (xy 158.75 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2131,7 +2125,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 68.58) (xy 53.34 68.58)
+			(xy 68.58 68.58) (xy 87.63 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2141,7 +2135,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 110.49) (xy 119.38 130.81)
+			(xy 153.67 110.49) (xy 153.67 130.81)
 		)
 		(stroke
 			(width 0)
@@ -2151,7 +2145,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 41.91) (xy 189.23 41.91)
+			(xy 96.52 41.91) (xy 223.52 41.91)
 		)
 		(stroke
 			(width 0)
@@ -2161,17 +2155,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 63.5) (xy 170.18 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "14fbf3e5-e8a6-4c4e-990f-71948fcd102e")
-	)
-	(wire
-		(pts
-			(xy 187.96 104.14) (xy 157.48 104.14)
+			(xy 222.25 104.14) (xy 191.77 104.14)
 		)
 		(stroke
 			(width 0)
@@ -2181,7 +2165,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 118.11) (xy 181.61 133.35)
+			(xy 215.9 118.11) (xy 215.9 133.35)
 		)
 		(stroke
 			(width 0)
@@ -2191,7 +2175,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 60.96) (xy 62.23 77.47)
+			(xy 96.52 60.96) (xy 96.52 77.47)
 		)
 		(stroke
 			(width 0)
@@ -2201,7 +2185,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 138.43) (xy 125.73 138.43)
+			(xy 161.29 138.43) (xy 160.02 138.43)
 		)
 		(stroke
 			(width 0)
@@ -2211,7 +2195,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 85.09) (xy 72.39 85.09)
+			(xy 87.63 85.09) (xy 106.68 85.09)
 		)
 		(stroke
 			(width 0)
@@ -2221,27 +2205,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 134.62) (xy 115.57 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1dd32419-53ee-46ad-aeea-c0ea43ac9997")
-	)
-	(wire
-		(pts
-			(xy 99.06 95.25) (xy 99.06 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1e8f6053-c9c4-4725-9390-5cbb49461663")
-	)
-	(wire
-		(pts
-			(xy 72.39 68.58) (xy 90.17 68.58)
+			(xy 106.68 68.58) (xy 124.46 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2251,7 +2215,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 114.3) (xy 121.92 123.19)
+			(xy 156.21 114.3) (xy 156.21 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2261,7 +2225,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 125.73) (xy 125.73 118.11)
+			(xy 160.02 125.73) (xy 160.02 118.11)
 		)
 		(stroke
 			(width 0)
@@ -2271,7 +2235,17 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 101.6) (xy 170.18 101.6)
+			(xy 157.48 87.63) (xy 157.48 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29c23f4a-0ea4-4405-8e99-b4ada9687275")
+	)
+	(wire
+		(pts
+			(xy 191.77 101.6) (xy 204.47 101.6)
 		)
 		(stroke
 			(width 0)
@@ -2281,17 +2255,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 88.9) (xy 170.18 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2cf7f831-e6e0-4dc5-9063-035676f90d59")
-	)
-	(wire
-		(pts
-			(xy 190.5 40.64) (xy 190.5 96.52)
+			(xy 224.79 40.64) (xy 224.79 96.52)
 		)
 		(stroke
 			(width 0)
@@ -2301,7 +2265,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 146.05) (xy 125.73 146.05)
+			(xy 161.29 146.05) (xy 160.02 146.05)
 		)
 		(stroke
 			(width 0)
@@ -2311,7 +2275,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 102.87) (xy 124.46 71.12)
+			(xy 158.75 102.87) (xy 158.75 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2321,7 +2285,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 96.52) (xy 157.48 96.52)
+			(xy 224.79 96.52) (xy 191.77 96.52)
 		)
 		(stroke
 			(width 0)
@@ -2331,7 +2295,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 68.58) (xy 124.46 66.04)
+			(xy 158.75 68.58) (xy 158.75 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2341,7 +2305,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 106.68) (xy 157.48 106.68)
+			(xy 220.98 106.68) (xy 191.77 106.68)
 		)
 		(stroke
 			(width 0)
@@ -2351,17 +2315,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 78.74) (xy 129.54 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44fd2baa-8eb2-4e42-b67c-5e8630263d2b")
-	)
-	(wire
-		(pts
-			(xy 62.23 77.47) (xy 62.23 95.25)
+			(xy 96.52 77.47) (xy 96.52 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2371,7 +2325,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 110.49) (xy 119.38 110.49)
+			(xy 196.85 110.49) (xy 153.67 110.49)
 		)
 		(stroke
 			(width 0)
@@ -2381,7 +2335,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 60.96) (xy 119.38 110.49)
+			(xy 153.67 60.96) (xy 153.67 110.49)
 		)
 		(stroke
 			(width 0)
@@ -2391,7 +2345,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 143.51) (xy 160.02 146.05)
+			(xy 194.31 143.51) (xy 194.31 146.05)
 		)
 		(stroke
 			(width 0)
@@ -2401,7 +2355,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 125.73) (xy 125.73 125.73)
+			(xy 161.29 125.73) (xy 160.02 125.73)
 		)
 		(stroke
 			(width 0)
@@ -2411,7 +2365,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 125.73) (xy 162.56 125.73)
+			(xy 194.31 125.73) (xy 196.85 125.73)
 		)
 		(stroke
 			(width 0)
@@ -2421,7 +2375,7 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 60.96) (xy 24.13 77.47)
+			(xy 58.42 60.96) (xy 58.42 77.47)
 		)
 		(stroke
 			(width 0)
@@ -2431,17 +2385,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 76.2) (xy 170.18 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "57b26d2c-dde2-40ad-88f9-6b3a94071f90")
-	)
-	(wire
-		(pts
-			(xy 109.22 102.87) (xy 124.46 102.87)
+			(xy 143.51 102.87) (xy 158.75 102.87)
 		)
 		(stroke
 			(width 0)
@@ -2451,17 +2395,17 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 88.9) (xy 121.92 88.9)
+			(xy 157.48 73.66) (xy 163.83 73.66)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "597c94a2-3475-4a40-a97d-3e8ff3dfe662")
+		(uuid "5ae84e6b-fc75-4857-8f27-bbc1e7d47e1d")
 	)
 	(wire
 		(pts
-			(xy 170.18 135.89) (xy 170.18 114.3)
+			(xy 204.47 135.89) (xy 204.47 114.3)
 		)
 		(stroke
 			(width 0)
@@ -2471,7 +2415,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 60.96) (xy 99.06 77.47)
+			(xy 133.35 60.96) (xy 133.35 77.47)
 		)
 		(stroke
 			(width 0)
@@ -2481,7 +2425,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 85.09) (xy 118.11 69.85)
+			(xy 152.4 85.09) (xy 152.4 69.85)
 		)
 		(stroke
 			(width 0)
@@ -2491,7 +2435,17 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 85.09) (xy 118.11 85.09)
+			(xy 133.35 95.25) (xy 133.35 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6a6be1f2-f1c0-43a9-850d-228bdd3d92a8")
+	)
+	(wire
+		(pts
+			(xy 143.51 85.09) (xy 152.4 85.09)
 		)
 		(stroke
 			(width 0)
@@ -2501,7 +2455,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 101.6) (xy 170.18 114.3)
+			(xy 204.47 101.6) (xy 204.47 114.3)
 		)
 		(stroke
 			(width 0)
@@ -2511,7 +2465,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 130.81) (xy 119.38 133.35)
+			(xy 153.67 130.81) (xy 153.67 133.35)
 		)
 		(stroke
 			(width 0)
@@ -2521,7 +2475,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 77.47) (xy 43.18 95.25)
+			(xy 77.47 77.47) (xy 77.47 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2531,7 +2485,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 77.47) (xy 80.01 95.25)
+			(xy 114.3 77.47) (xy 114.3 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2541,7 +2495,17 @@
 	)
 	(wire
 		(pts
-			(xy 24.13 77.47) (xy 24.13 95.25)
+			(xy 161.29 45.72) (xy 161.29 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73696db2-0f47-49f4-8cbe-3b2dda744ebd")
+	)
+	(wire
+		(pts
+			(xy 58.42 77.47) (xy 58.42 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2551,7 +2515,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 68.58) (xy 109.22 68.58)
+			(xy 124.46 68.58) (xy 143.51 68.58)
 		)
 		(stroke
 			(width 0)
@@ -2561,7 +2525,17 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 60.96) (xy 80.01 77.47)
+			(xy 49.53 102.87) (xy 68.58 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78d16a3a-7e91-4c07-a1ca-8a42c320b1a6")
+	)
+	(wire
+		(pts
+			(xy 114.3 60.96) (xy 114.3 77.47)
 		)
 		(stroke
 			(width 0)
@@ -2571,7 +2545,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 60.96) (xy 181.61 60.96)
+			(xy 191.77 60.96) (xy 215.9 60.96)
 		)
 		(stroke
 			(width 0)
@@ -2581,7 +2555,7 @@
 	)
 	(wire
 		(pts
-			(xy 118.11 69.85) (xy 125.73 69.85)
+			(xy 152.4 69.85) (xy 160.02 69.85)
 		)
 		(stroke
 			(width 0)
@@ -2591,7 +2565,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 140.97) (xy 160.02 143.51)
+			(xy 194.31 140.97) (xy 194.31 143.51)
 		)
 		(stroke
 			(width 0)
@@ -2601,7 +2575,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 133.35) (xy 119.38 133.35)
+			(xy 161.29 133.35) (xy 153.67 133.35)
 		)
 		(stroke
 			(width 0)
@@ -2611,7 +2585,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 123.19) (xy 127 123.19)
+			(xy 156.21 123.19) (xy 161.29 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2621,7 +2595,7 @@
 	)
 	(wire
 		(pts
-			(xy 72.39 102.87) (xy 90.17 102.87)
+			(xy 106.68 102.87) (xy 124.46 102.87)
 		)
 		(stroke
 			(width 0)
@@ -2631,7 +2605,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 66.04) (xy 129.54 66.04)
+			(xy 158.75 66.04) (xy 163.83 66.04)
 		)
 		(stroke
 			(width 0)
@@ -2641,7 +2615,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 60.96) (xy 181.61 118.11)
+			(xy 215.9 60.96) (xy 215.9 118.11)
 		)
 		(stroke
 			(width 0)
@@ -2651,7 +2625,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 71.12) (xy 129.54 71.12)
+			(xy 158.75 71.12) (xy 163.83 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2661,7 +2635,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 44.45) (xy 186.69 106.68)
+			(xy 220.98 44.45) (xy 220.98 106.68)
 		)
 		(stroke
 			(width 0)
@@ -2671,17 +2645,27 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 63.5) (xy 121.92 76.2)
+			(xy 152.4 120.65) (xy 152.4 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8d3c440b-56fb-43d6-85a8-b425d91b6e4f")
+		(uuid "8b338d59-8662-48f8-a012-c4cf6964a022")
 	)
 	(wire
 		(pts
-			(xy 90.17 102.87) (xy 109.22 102.87)
+			(xy 49.53 85.09) (xy 68.58 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8bb35720-dc25-4b3d-9b0b-319d4d6617a5")
+	)
+	(wire
+		(pts
+			(xy 124.46 102.87) (xy 143.51 102.87)
 		)
 		(stroke
 			(width 0)
@@ -2691,7 +2675,27 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 85.09) (xy 109.22 85.09)
+			(xy 39.37 60.96) (xy 39.37 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8f235a89-b402-4965-84e0-cac647a1da06")
+	)
+	(wire
+		(pts
+			(xy 161.29 106.68) (xy 163.83 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "972f5116-1ca4-4101-84b1-6a0abd5a3123")
+	)
+	(wire
+		(pts
+			(xy 124.46 85.09) (xy 143.51 85.09)
 		)
 		(stroke
 			(width 0)
@@ -2701,27 +2705,27 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 134.62) (xy 115.57 78.74)
+			(xy 39.37 45.72) (xy 161.29 45.72)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9dac69d7-d7cc-4e25-9b62-cfc0e17a1dc0")
+		(uuid "9af338a9-c10e-4d80-93e6-7d2053d10842")
 	)
 	(wire
 		(pts
-			(xy 157.48 63.5) (xy 170.18 63.5)
+			(xy 39.37 95.25) (xy 39.37 77.47)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "9e7a8f3d-dd33-47b7-afca-c7a7ba93a089")
+		(uuid "9b43e61c-b103-4220-a827-b7331a4b48c6")
 	)
 	(wire
 		(pts
-			(xy 99.06 60.96) (xy 99.06 39.37)
+			(xy 133.35 60.96) (xy 133.35 39.37)
 		)
 		(stroke
 			(width 0)
@@ -2731,7 +2735,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 85.09) (xy 53.34 85.09)
+			(xy 68.58 85.09) (xy 87.63 85.09)
 		)
 		(stroke
 			(width 0)
@@ -2741,7 +2745,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 60.96) (xy 129.54 60.96)
+			(xy 153.67 60.96) (xy 163.83 60.96)
 		)
 		(stroke
 			(width 0)
@@ -2751,7 +2755,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 60.96) (xy 43.18 43.18)
+			(xy 77.47 60.96) (xy 77.47 43.18)
 		)
 		(stroke
 			(width 0)
@@ -2761,17 +2765,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 111.76) (xy 99.06 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a31085ac-c417-40d7-8a90-9cbb9068107e")
-	)
-	(wire
-		(pts
-			(xy 24.13 44.45) (xy 186.69 44.45)
+			(xy 58.42 44.45) (xy 220.98 44.45)
 		)
 		(stroke
 			(width 0)
@@ -2781,17 +2775,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 101.6) (xy 121.92 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a9616d88-759f-4d59-ab4c-8ed2ed28dbfb")
-	)
-	(wire
-		(pts
-			(xy 72.39 85.09) (xy 90.17 85.09)
+			(xy 106.68 85.09) (xy 124.46 85.09)
 		)
 		(stroke
 			(width 0)
@@ -2801,17 +2785,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 101.6) (xy 121.92 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ad53e371-e36e-43f0-8c00-3d35543e1c0e")
-	)
-	(wire
-		(pts
-			(xy 24.13 60.96) (xy 24.13 44.45)
+			(xy 58.42 60.96) (xy 58.42 44.45)
 		)
 		(stroke
 			(width 0)
@@ -2821,7 +2795,7 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 148.59) (xy 170.18 135.89)
+			(xy 204.47 148.59) (xy 204.47 135.89)
 		)
 		(stroke
 			(width 0)
@@ -2831,7 +2805,17 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 138.43) (xy 125.73 125.73)
+			(xy 114.3 95.25) (xy 114.3 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2a5de21-24de-4a39-a957-48c5b9d6bd04")
+	)
+	(wire
+		(pts
+			(xy 160.02 138.43) (xy 160.02 125.73)
 		)
 		(stroke
 			(width 0)
@@ -2841,7 +2825,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 143.51) (xy 121.92 140.97)
+			(xy 156.21 143.51) (xy 156.21 140.97)
 		)
 		(stroke
 			(width 0)
@@ -2851,7 +2835,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 140.97) (xy 121.92 123.19)
+			(xy 156.21 140.97) (xy 156.21 123.19)
 		)
 		(stroke
 			(width 0)
@@ -2861,7 +2845,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 146.05) (xy 125.73 138.43)
+			(xy 160.02 146.05) (xy 160.02 138.43)
 		)
 		(stroke
 			(width 0)
@@ -2871,7 +2855,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 128.27) (xy 162.56 125.73)
+			(xy 196.85 128.27) (xy 196.85 125.73)
 		)
 		(stroke
 			(width 0)
@@ -2881,7 +2865,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 77.47) (xy 99.06 95.25)
+			(xy 133.35 77.47) (xy 133.35 95.25)
 		)
 		(stroke
 			(width 0)
@@ -2891,17 +2875,17 @@
 	)
 	(wire
 		(pts
-			(xy 127 119.38) (xy 127 73.66)
+			(xy 39.37 77.47) (xy 39.37 60.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b73a9060-bd91-490b-be1b-29ad96e17d49")
+		(uuid "b860b47d-ba76-400d-abc4-8f8728d4b8f2")
 	)
 	(wire
 		(pts
-			(xy 127 143.51) (xy 121.92 143.51)
+			(xy 161.29 143.51) (xy 156.21 143.51)
 		)
 		(stroke
 			(width 0)
@@ -2911,7 +2895,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 40.64) (xy 190.5 40.64)
+			(xy 114.3 40.64) (xy 224.79 40.64)
 		)
 		(stroke
 			(width 0)
@@ -2921,7 +2905,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 41.91) (xy 189.23 99.06)
+			(xy 223.52 41.91) (xy 223.52 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2931,27 +2915,17 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 119.38) (xy 127 119.38)
+			(xy 124.46 120.65) (xy 143.51 120.65)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c5923c97-d58a-4d49-b136-173857739b6f")
+		(uuid "c5970858-45f9-42c5-b5f1-00737ec11831")
 	)
 	(wire
 		(pts
-			(xy 170.18 76.2) (xy 170.18 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "caae5627-2342-4a01-84dc-41a1824110aa")
-	)
-	(wire
-		(pts
-			(xy 160.02 148.59) (xy 170.18 148.59)
+			(xy 194.31 148.59) (xy 204.47 148.59)
 		)
 		(stroke
 			(width 0)
@@ -2961,7 +2935,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 125.73) (xy 162.56 110.49)
+			(xy 196.85 125.73) (xy 196.85 110.49)
 		)
 		(stroke
 			(width 0)
@@ -2971,7 +2945,7 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 43.18) (xy 187.96 43.18)
+			(xy 77.47 43.18) (xy 222.25 43.18)
 		)
 		(stroke
 			(width 0)
@@ -2981,7 +2955,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 140.97) (xy 121.92 140.97)
+			(xy 161.29 140.97) (xy 156.21 140.97)
 		)
 		(stroke
 			(width 0)
@@ -2991,7 +2965,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 133.35) (xy 160.02 133.35)
+			(xy 215.9 133.35) (xy 194.31 133.35)
 		)
 		(stroke
 			(width 0)
@@ -3001,7 +2975,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 39.37) (xy 191.77 39.37)
+			(xy 133.35 39.37) (xy 226.06 39.37)
 		)
 		(stroke
 			(width 0)
@@ -3011,7 +2985,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 118.11) (xy 181.61 118.11)
+			(xy 160.02 118.11) (xy 215.9 118.11)
 		)
 		(stroke
 			(width 0)
@@ -3021,7 +2995,7 @@
 	)
 	(wire
 		(pts
-			(xy 34.29 102.87) (xy 53.34 102.87)
+			(xy 68.58 102.87) (xy 87.63 102.87)
 		)
 		(stroke
 			(width 0)
@@ -3031,17 +3005,17 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 88.9) (xy 170.18 101.6)
+			(xy 49.53 68.58) (xy 68.58 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "dafa3ece-db76-44df-abcc-3b74cf23412a")
+		(uuid "d9d982a8-1487-453c-b683-fae9a57e0492")
 	)
 	(wire
 		(pts
-			(xy 160.02 138.43) (xy 160.02 140.97)
+			(xy 194.31 138.43) (xy 194.31 140.97)
 		)
 		(stroke
 			(width 0)
@@ -3051,7 +3025,7 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 60.96) (xy 62.23 41.91)
+			(xy 96.52 60.96) (xy 96.52 41.91)
 		)
 		(stroke
 			(width 0)
@@ -3061,7 +3035,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 69.85) (xy 125.73 68.58)
+			(xy 160.02 69.85) (xy 160.02 68.58)
 		)
 		(stroke
 			(width 0)
@@ -3071,7 +3045,7 @@
 	)
 	(wire
 		(pts
-			(xy 187.96 43.18) (xy 187.96 104.14)
+			(xy 222.25 43.18) (xy 222.25 104.14)
 		)
 		(stroke
 			(width 0)
@@ -3081,7 +3055,7 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 39.37) (xy 191.77 93.98)
+			(xy 226.06 39.37) (xy 226.06 93.98)
 		)
 		(stroke
 			(width 0)
@@ -3091,37 +3065,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 73.66) (xy 129.54 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "efc3cdf7-5d87-48fe-9f9e-97aece192f56")
-	)
-	(wire
-		(pts
-			(xy 129.54 63.5) (xy 121.92 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f00c67a1-f561-4a45-b732-faad23229a03")
-	)
-	(wire
-		(pts
-			(xy 121.92 88.9) (xy 121.92 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f076ea1d-82bb-480e-8a0a-dba9778ec978")
-	)
-	(wire
-		(pts
-			(xy 43.18 60.96) (xy 43.18 77.47)
+			(xy 77.47 60.96) (xy 77.47 77.47)
 		)
 		(stroke
 			(width 0)
@@ -3131,7 +3075,7 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 99.06) (xy 157.48 99.06)
+			(xy 223.52 99.06) (xy 191.77 99.06)
 		)
 		(stroke
 			(width 0)
@@ -3141,17 +3085,7 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 76.2) (xy 129.54 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f4a16c16-4c62-479f-94b6-023d23222ee5")
-	)
-	(wire
-		(pts
-			(xy 53.34 68.58) (xy 72.39 68.58)
+			(xy 87.63 68.58) (xy 106.68 68.58)
 		)
 		(stroke
 			(width 0)
@@ -3161,7 +3095,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 146.05) (xy 160.02 148.59)
+			(xy 194.31 146.05) (xy 194.31 148.59)
 		)
 		(stroke
 			(width 0)
@@ -3171,7 +3105,17 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 114.3) (xy 121.92 114.3)
+			(xy 143.51 120.65) (xy 152.4 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5889e40-97b8-4b1a-8483-e3cca40f3c08")
+	)
+	(wire
+		(pts
+			(xy 204.47 114.3) (xy 156.21 114.3)
 		)
 		(stroke
 			(width 0)
@@ -3181,7 +3125,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 130.81) (xy 119.38 130.81)
+			(xy 161.29 130.81) (xy 153.67 130.81)
 		)
 		(stroke
 			(width 0)
@@ -3191,7 +3135,7 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 68.58) (xy 129.54 68.58)
+			(xy 160.02 68.58) (xy 163.83 68.58)
 		)
 		(stroke
 			(width 0)
@@ -3201,7 +3145,7 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 102.87) (xy 72.39 102.87)
+			(xy 87.63 102.87) (xy 106.68 102.87)
 		)
 		(stroke
 			(width 0)
@@ -3211,7 +3155,7 @@
 	)
 	(symbol
 		(lib_id "Kiboar:Placeholder_Diode")
-		(at 109.22 130.81 90)
+		(at 49.53 64.77 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3220,9 +3164,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "0d088f8b-078b-4f6d-8359-118717438775")
-		(property "Reference" "D17"
-			(at 111.76 129.5399 90)
+		(uuid "0a3a79dc-ac9c-4d2c-806c-d35d2692736d")
+		(property "Reference" "D16"
+			(at 52.07 63.4999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3233,7 +3177,7 @@
 			)
 		)
 		(property "Value" "Diode"
-			(at 111.76 132.0799 90)
+			(at 52.07 66.0399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3244,7 +3188,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Kiboar_Diode:Diode_DO-35"
-			(at 109.22 130.81 0)
+			(at 49.53 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3255,7 +3199,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 130.81 0)
+			(at 49.53 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3266,7 +3210,7 @@
 			)
 		)
 		(property "Description" "1N4148 (DO-35) or 1N4148W (SOD-123)"
-			(at 103.632 130.302 0)
+			(at 43.942 64.262 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3277,7 +3221,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 105.918 127.254 0)
+			(at 46.228 61.214 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3288,7 +3232,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 101.6 130.81 0)
+			(at 41.91 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3299,7 +3243,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 109.22 130.81 0)
+			(at 49.53 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3310,7 +3254,7 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 109.22 130.81 0)
+			(at 49.53 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3321,15 +3265,15 @@
 			)
 		)
 		(pin "2"
-			(uuid "abab7439-f32c-481c-b0d4-7deeeb3146b0")
+			(uuid "896df713-9609-4e5a-a1b9-5dcad489db00")
 		)
 		(pin "1"
-			(uuid "affb4acc-cc8b-4891-b70a-4de122aec764")
+			(uuid "12e5de4e-d2db-4dd8-8bb2-0095bd0f33c0")
 		)
 		(instances
 			(project "splited-keyboard"
 				(path "/2b3fa48f-04cc-4157-a815-e18f81ecf139"
-					(reference "D17")
+					(reference "D16")
 					(unit 1)
 				)
 			)
@@ -3337,109 +3281,7 @@
 	)
 	(symbol
 		(lib_id "PCM_Kiboar:Placeholder_Switch")
-		(at 104.14 111.76 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0d1b7d10-2989-49af-a2ff-c644b1c95db9")
-		(property "Reference" "SW16"
-			(at 104.14 104.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Switch"
-			(at 104.14 106.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 104.14 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 104.14 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 104.14 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Author" "Raul Mora"
-			(at 104.14 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "License" "MIT"
-			(at 104.14 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "332ca9df-8347-4699-83de-b64165b5cd92")
-		)
-		(pin "2"
-			(uuid "7e6dcd74-b292-4ed3-9411-d3a9172138a8")
-		)
-		(instances
-			(project "splited-keyboard"
-				(path "/2b3fa48f-04cc-4157-a815-e18f81ecf139"
-					(reference "SW16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "PCM_Kiboar:Placeholder_Switch")
-		(at 85.09 60.96 0)
+		(at 119.38 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3450,7 +3292,7 @@
 		(fields_autoplaced yes)
 		(uuid "0d7b145f-373a-46ac-8160-6b72b5b9201a")
 		(property "Reference" "SW10"
-			(at 85.09 53.34 0)
+			(at 119.38 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3460,7 +3302,7 @@
 			)
 		)
 		(property "Value" "Switch"
-			(at 85.09 55.88 0)
+			(at 119.38 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3470,7 +3312,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 85.09 55.88 0)
+			(at 119.38 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3481,7 +3323,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 55.88 0)
+			(at 119.38 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3492,7 +3334,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 85.09 60.96 0)
+			(at 119.38 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3503,7 +3345,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 85.09 60.96 0)
+			(at 119.38 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3514,7 +3356,7 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 85.09 60.96 0)
+			(at 119.38 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3541,133 +3383,7 @@
 	)
 	(symbol
 		(lib_id "Kiboar:Placeholder_Diode")
-		(at 109.22 115.57 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "0d975952-add3-4e98-b61e-327c758f148d")
-		(property "Reference" "D16"
-			(at 111.76 114.2999 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "Diode"
-			(at 111.76 116.8399 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "PCM_Kiboar_Diode:Diode_DO-35"
-			(at 109.22 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 109.22 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "1N4148 (DO-35) or 1N4148W (SOD-123)"
-			(at 103.632 115.062 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 105.918 112.014 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 101.6 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Author" "Raul Mora"
-			(at 109.22 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "License" "MIT"
-			(at 109.22 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e048ef80-4b97-48ad-a7bf-51ee780e628d")
-		)
-		(pin "1"
-			(uuid "c374e0af-7c1e-417b-b58f-e1c174617878")
-		)
-		(instances
-			(project "splited-keyboard"
-				(path "/2b3fa48f-04cc-4157-a815-e18f81ecf139"
-					(reference "D16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Kiboar:Placeholder_Diode")
-		(at 53.34 81.28 90)
+		(at 87.63 81.28 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3678,7 +3394,7 @@
 		(fields_autoplaced yes)
 		(uuid "1016dfcd-b87e-4064-9a06-0c2d14813ddd")
 		(property "Reference" "D5"
-			(at 55.88 80.0099 90)
+			(at 90.17 80.0099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3689,7 +3405,7 @@
 			)
 		)
 		(property "Value" "Diode"
-			(at 55.88 82.5499 90)
+			(at 90.17 82.5499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3700,7 +3416,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Kiboar_Diode:Diode_DO-35"
-			(at 53.34 81.28 0)
+			(at 87.63 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3711,7 +3427,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 53.34 81.28 0)
+			(at 87.63 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3722,7 +3438,7 @@
 			)
 		)
 		(property "Description" "1N4148 (DO-35) or 1N4148W (SOD-123)"
-			(at 47.752 80.772 0)
+			(at 82.042 80.772 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3733,7 +3449,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 50.038 77.724 0)
+			(at 84.328 77.724 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3744,7 +3460,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 45.72 81.28 0)
+			(at 80.01 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3755,7 +3471,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 53.34 81.28 0)
+			(at 87.63 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3766,7 +3482,7 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 53.34 81.28 0)
+			(at 87.63 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3792,110 +3508,8 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_Kiboar:Placeholder_Switch")
-		(at 104.14 127 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "142769e6-9c70-4f9a-adeb-6c30e701b974")
-		(property "Reference" "SW17"
-			(at 104.14 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "Switch"
-			(at 104.14 121.92 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 104.14 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 104.14 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 104.14 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Author" "Raul Mora"
-			(at 104.14 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "License" "MIT"
-			(at 104.14 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "616f8a08-84f0-4ef4-bfea-245b3dcb13d1")
-		)
-		(pin "2"
-			(uuid "fc70df4c-80f9-4a58-a821-22bf38e82490")
-		)
-		(instances
-			(project "splited-keyboard"
-				(path "/2b3fa48f-04cc-4157-a815-e18f81ecf139"
-					(reference "SW17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Kiboar:Placeholder_Diode")
-		(at 109.22 99.06 90)
+		(at 143.51 99.06 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3906,7 +3520,7 @@
 		(fields_autoplaced yes)
 		(uuid "14c4e916-cc79-4b74-bc82-b5fc9d9ed581")
 		(property "Reference" "D15"
-			(at 111.76 97.7899 90)
+			(at 146.05 97.7899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3917,7 +3531,7 @@
 			)
 		)
 		(property "Value" "Diode"
-			(at 111.76 100.3299 90)
+			(at 146.05 100.3299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3928,7 +3542,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Kiboar_Diode:Diode_DO-35"
-			(at 109.22 99.06 0)
+			(at 143.51 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3939,7 +3553,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 99.06 0)
+			(at 143.51 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3950,7 +3564,7 @@
 			)
 		)
 		(property "Description" "1N4148 (DO-35) or 1N4148W (SOD-123)"
-			(at 103.632 98.552 0)
+			(at 137.922 98.552 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3961,7 +3575,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 105.918 95.504 0)
+			(at 140.208 95.504 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3972,7 +3586,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 101.6 99.06 0)
+			(at 135.89 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3983,7 +3597,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 109.22 99.06 0)
+			(at 143.51 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3994,7 +3608,7 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 109.22 99.06 0)
+			(at 143.51 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4021,7 +3635,7 @@
 	)
 	(symbol
 		(lib_id "PCM_Kiboar:Placeholder_Switch")
-		(at 104.14 60.96 0)
+		(at 44.45 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4030,9 +3644,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "1cfa8418-98ce-4be3-9a7b-32d97f983103")
-		(property "Reference" "SW13"
-			(at 104.14 53.34 0)
+		(uuid "1936b180-20e3-4cea-a218-db04a58c0597")
+		(property "Reference" "SW16"
+			(at 44.45 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4042,7 +3656,7 @@
 			)
 		)
 		(property "Value" "Switch"
-			(at 104.14 55.88 0)
+			(at 44.45 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4052,7 +3666,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 104.14 55.88 0)
+			(at 44.45 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4063,7 +3677,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 55.88 0)
+			(at 44.45 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4074,7 +3688,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 104.14 60.96 0)
+			(at 44.45 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4085,7 +3699,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 104.14 60.96 0)
+			(at 44.45 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4096,7 +3710,109 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 104.14 60.96 0)
+			(at 44.45 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "35a534e3-6348-47da-b279-19c6c7138317")
+		)
+		(pin "2"
+			(uuid "dbe0a14a-fbd3-4407-855a-f2d1caf87a1e")
+		)
+		(instances
+			(project "splited-keyboard"
+				(path "/2b3fa48f-04cc-4157-a815-e18f81ecf139"
+					(reference "SW16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_Kiboar:Placeholder_Switch")
+		(at 138.43 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1cfa8418-98ce-4be3-9a7b-32d97f983103")
+		(property "Reference" "SW13"
+			(at 138.43 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Switch"
+			(at 138.43 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+			(at 138.43 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 138.43 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 138.43 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Author" "Raul Mora"
+			(at 138.43 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" "MIT"
+			(at 138.43 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4123,7 +3839,7 @@
 	)
 	(symbol
 		(lib_id "Kiboar:Placeholder_Diode")
-		(at 109.22 64.77 90)
+		(at 143.51 64.77 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4134,7 +3850,7 @@
 		(fields_autoplaced yes)
 		(uuid "2a57823b-79f2-4141-b75a-bf0d7d4d1c0e")
 		(property "Reference" "D13"
-			(at 111.76 63.4999 90)
+			(at 146.05 63.4999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4145,7 +3861,7 @@
 			)
 		)
 		(property "Value" "Diode"
-			(at 111.76 66.0399 90)
+			(at 146.05 66.0399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4156,7 +3872,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Kiboar_Diode:Diode_DO-35"
-			(at 109.22 64.77 0)
+			(at 143.51 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4167,7 +3883,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 64.77 0)
+			(at 143.51 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4178,7 +3894,7 @@
 			)
 		)
 		(property "Description" "1N4148 (DO-35) or 1N4148W (SOD-123)"
-			(at 103.632 64.262 0)
+			(at 137.922 64.262 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4189,7 +3905,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 105.918 61.214 0)
+			(at 140.208 61.214 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4200,7 +3916,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 101.6 64.77 0)
+			(at 135.89 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4211,7 +3927,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 109.22 64.77 0)
+			(at 143.51 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4222,7 +3938,7 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 109.22 64.77 0)
+			(at 143.51 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4248,8 +3964,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Kiboar:Placeholder_Diode")
-		(at 90.17 64.77 90)
+		(lib_id "PCM_Kiboar:Placeholder_Switch")
+		(at 44.45 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4258,31 +3974,29 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "38f45157-7cd1-4028-a72c-1a679a1f4ca1")
-		(property "Reference" "D10"
-			(at 92.71 63.4999 90)
+		(uuid "376e2dcc-0279-40f2-8696-d77641e652ea")
+		(property "Reference" "SW17"
+			(at 44.45 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "Diode"
-			(at 92.71 66.0399 90)
+		(property "Value" "Switch"
+			(at 44.45 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_Kiboar_Diode:Diode_DO-35"
-			(at 90.17 64.77 0)
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+			(at 44.45 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4293,7 +4007,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.17 64.77 0)
+			(at 44.45 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4303,30 +4017,8 @@
 				)
 			)
 		)
-		(property "Description" "1N4148 (DO-35) or 1N4148W (SOD-123)"
-			(at 84.582 64.262 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 86.868 61.214 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 82.55 64.77 0)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 44.45 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4337,7 +4029,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 90.17 64.77 0)
+			(at 44.45 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4348,7 +4040,133 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 90.17 64.77 0)
+			(at 44.45 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c936a450-0a02-46be-a776-1fe763980636")
+		)
+		(pin "2"
+			(uuid "28143825-c799-4c20-964c-65d18ff7ba4c")
+		)
+		(instances
+			(project "splited-keyboard"
+				(path "/2b3fa48f-04cc-4157-a815-e18f81ecf139"
+					(reference "SW17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Kiboar:Placeholder_Diode")
+		(at 124.46 64.77 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "38f45157-7cd1-4028-a72c-1a679a1f4ca1")
+		(property "Reference" "D10"
+			(at 127 63.4999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Diode"
+			(at 127 66.0399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "PCM_Kiboar_Diode:Diode_DO-35"
+			(at 124.46 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1N4148 (DO-35) or 1N4148W (SOD-123)"
+			(at 118.872 64.262 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 121.158 61.214 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 116.84 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Author" "Raul Mora"
+			(at 124.46 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" "MIT"
+			(at 124.46 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4375,7 +4193,7 @@
 	)
 	(symbol
 		(lib_id "Kiboar:Placeholder_Diode")
-		(at 72.39 99.06 90)
+		(at 106.68 99.06 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4386,7 +4204,7 @@
 		(fields_autoplaced yes)
 		(uuid "3c7dbc8e-4082-4279-a7f8-e181a9a17dc0")
 		(property "Reference" "D9"
-			(at 74.93 97.7899 90)
+			(at 109.22 97.7899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4397,7 +4215,7 @@
 			)
 		)
 		(property "Value" "Diode"
-			(at 74.93 100.3299 90)
+			(at 109.22 100.3299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4408,7 +4226,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Kiboar_Diode:Diode_DO-35"
-			(at 72.39 99.06 0)
+			(at 106.68 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4419,7 +4237,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 99.06 0)
+			(at 106.68 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4430,7 +4248,7 @@
 			)
 		)
 		(property "Description" "1N4148 (DO-35) or 1N4148W (SOD-123)"
-			(at 66.802 98.552 0)
+			(at 101.092 98.552 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4441,7 +4259,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 69.088 95.504 0)
+			(at 103.378 95.504 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4452,7 +4270,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 64.77 99.06 0)
+			(at 99.06 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4463,7 +4281,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 72.39 99.06 0)
+			(at 106.68 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4474,7 +4292,7 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 72.39 99.06 0)
+			(at 106.68 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4501,7 +4319,7 @@
 	)
 	(symbol
 		(lib_id "PCM_Kiboar:Placeholder_Switch")
-		(at 29.21 95.25 0)
+		(at 119.38 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4510,9 +4328,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "48b02b11-31be-4c49-8e07-a9fdf4568e9c")
-		(property "Reference" "SW7"
-			(at 29.21 87.63 0)
+		(uuid "3f18beca-2fa6-4070-b3b8-69eb2f4b2338")
+		(property "Reference" "SW19"
+			(at 119.38 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4522,7 +4340,7 @@
 			)
 		)
 		(property "Value" "Switch"
-			(at 29.21 90.17 0)
+			(at 119.38 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4532,7 +4350,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 29.21 90.17 0)
+			(at 119.38 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4543,7 +4361,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 29.21 90.17 0)
+			(at 119.38 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4554,7 +4372,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 29.21 95.25 0)
+			(at 119.38 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4565,7 +4383,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 29.21 95.25 0)
+			(at 119.38 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4576,7 +4394,235 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 29.21 95.25 0)
+			(at 119.38 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8b09e5b9-b5fd-469b-879e-50e24acc9204")
+		)
+		(pin "2"
+			(uuid "d8f92b04-9b79-41ea-ace0-315e8bd3309c")
+		)
+		(instances
+			(project "splited-keyboard"
+				(path "/2b3fa48f-04cc-4157-a815-e18f81ecf139"
+					(reference "SW19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Kiboar:Placeholder_Diode")
+		(at 124.46 116.84 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "447e138e-5d97-4798-9d82-912b3030fd13")
+		(property "Reference" "D19"
+			(at 127 115.5699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Diode"
+			(at 127 118.1099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "PCM_Kiboar_Diode:Diode_DO-35"
+			(at 124.46 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1N4148 (DO-35) or 1N4148W (SOD-123)"
+			(at 118.872 116.332 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 121.158 113.284 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 116.84 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Author" "Raul Mora"
+			(at 124.46 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" "MIT"
+			(at 124.46 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6a78a1e6-44fe-4c87-9762-6af90ed1e57f")
+		)
+		(pin "1"
+			(uuid "1634e558-3a11-4241-972e-d5abc5d8d1d4")
+		)
+		(instances
+			(project "splited-keyboard"
+				(path "/2b3fa48f-04cc-4157-a815-e18f81ecf139"
+					(reference "D19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_Kiboar:Placeholder_Switch")
+		(at 63.5 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "48b02b11-31be-4c49-8e07-a9fdf4568e9c")
+		(property "Reference" "SW7"
+			(at 63.5 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Switch"
+			(at 63.5 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+			(at 63.5 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 63.5 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 63.5 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Author" "Raul Mora"
+			(at 63.5 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" "MIT"
+			(at 63.5 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4603,7 +4649,7 @@
 	)
 	(symbol
 		(lib_id "PCM_Kiboar:Placeholder_Switch")
-		(at 29.21 60.96 0)
+		(at 63.5 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4614,7 +4660,7 @@
 		(fields_autoplaced yes)
 		(uuid "4a3f1476-b209-4294-9c32-60ed4ff64d8b")
 		(property "Reference" "SW1"
-			(at 29.21 53.34 0)
+			(at 63.5 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4624,7 +4670,7 @@
 			)
 		)
 		(property "Value" "Switch"
-			(at 29.21 55.88 0)
+			(at 63.5 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4634,7 +4680,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 29.21 55.88 0)
+			(at 63.5 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4645,7 +4691,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 29.21 55.88 0)
+			(at 63.5 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4656,7 +4702,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 29.21 60.96 0)
+			(at 63.5 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4667,7 +4713,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 29.21 60.96 0)
+			(at 63.5 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4678,7 +4724,7 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 29.21 60.96 0)
+			(at 63.5 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4705,7 +4751,7 @@
 	)
 	(symbol
 		(lib_id "PCM_Kiboar:Placeholder_Switch")
-		(at 104.14 95.25 0)
+		(at 138.43 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4716,7 +4762,7 @@
 		(fields_autoplaced yes)
 		(uuid "4e7a49c8-0400-432f-8625-c190795cbc04")
 		(property "Reference" "SW15"
-			(at 104.14 87.63 0)
+			(at 138.43 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4726,7 +4772,7 @@
 			)
 		)
 		(property "Value" "Switch"
-			(at 104.14 90.17 0)
+			(at 138.43 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4736,7 +4782,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 104.14 90.17 0)
+			(at 138.43 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4747,7 +4793,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 90.17 0)
+			(at 138.43 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4758,7 +4804,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 104.14 95.25 0)
+			(at 138.43 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4769,7 +4815,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 104.14 95.25 0)
+			(at 138.43 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4780,7 +4826,7 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 104.14 95.25 0)
+			(at 138.43 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4807,7 +4853,7 @@
 	)
 	(symbol
 		(lib_id "PCM_Kiboar:USB-C_216990-0001")
-		(at 143.51 133.35 0)
+		(at 177.8 133.35 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4818,7 +4864,7 @@
 		(fields_autoplaced yes)
 		(uuid "5546429f-ecdb-4b80-854c-9f638548f0fe")
 		(property "Reference" "J1"
-			(at 143.51 115.57 0)
+			(at 177.8 115.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4828,7 +4874,7 @@
 			)
 		)
 		(property "Value" "USB-C_216990-0001"
-			(at 143.51 118.11 0)
+			(at 177.8 118.11 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4838,7 +4884,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Kiboar_USBC:2169900001"
-			(at 172.72 228.27 0)
+			(at 207.01 228.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4850,7 +4896,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/2169900001_sd.pdf"
-			(at 172.72 328.27 0)
+			(at 207.01 328.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4862,7 +4908,7 @@
 			)
 		)
 		(property "Description" "USB-C receptacle 216990-0001"
-			(at 127 123.19 0)
+			(at 161.29 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4873,7 +4919,7 @@
 			)
 		)
 		(property "Manufacturer" "Molex"
-			(at 143.51 133.35 0)
+			(at 177.8 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4884,7 +4930,7 @@
 			)
 		)
 		(property "MPN" "216990-0001"
-			(at 143.51 133.35 0)
+			(at 177.8 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4895,7 +4941,7 @@
 			)
 		)
 		(property "Height" "3.36"
-			(at 172.72 528.27 0)
+			(at 207.01 528.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4907,7 +4953,7 @@
 			)
 		)
 		(property "Mouser Part Number" "538-216990-0001"
-			(at 172.72 828.27 0)
+			(at 207.01 828.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4919,7 +4965,7 @@
 			)
 		)
 		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Molex/216990-0001?qs=DRkmTr78QAS%252B9wQ3YlpV3Q%3D%3D"
-			(at 172.72 928.27 0)
+			(at 207.01 928.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4931,7 +4977,7 @@
 			)
 		)
 		(property "Arrow Part Number" "216990-0001"
-			(at 172.72 1028.27 0)
+			(at 207.01 1028.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4943,7 +4989,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" "https://www.arrow.com/en/products/216990-0001/molex?utm_currency=USD&region=nac"
-			(at 172.72 1128.27 0)
+			(at 207.01 1128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4955,7 +5001,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 143.51 133.35 0)
+			(at 177.8 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4966,7 +5012,7 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 143.51 133.35 0)
+			(at 177.8 133.35 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5046,8 +5092,8 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_Kiboar:Placeholder_Switch")
-		(at 48.26 95.25 0)
+		(lib_id "Kiboar:Placeholder_Diode")
+		(at 49.53 81.28 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5056,29 +5102,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "5d3d9e73-9d07-4a23-b713-fe81ac76c829")
-		(property "Reference" "SW8"
-			(at 48.26 87.63 0)
+		(uuid "5a6a652c-bb5f-402b-977b-0c73f84386e0")
+		(property "Reference" "D17"
+			(at 52.07 80.0099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "Switch"
-			(at 48.26 90.17 0)
+		(property "Value" "Diode"
+			(at 52.07 82.5499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 48.26 90.17 0)
+		(property "Footprint" "PCM_Kiboar_Diode:Diode_DO-35"
+			(at 49.53 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5089,7 +5137,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 90.17 0)
+			(at 49.53 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5099,8 +5147,30 @@
 				)
 			)
 		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 48.26 95.25 0)
+		(property "Description" "1N4148 (DO-35) or 1N4148W (SOD-123)"
+			(at 43.942 80.772 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 46.228 77.724 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 41.91 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5111,7 +5181,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 48.26 95.25 0)
+			(at 49.53 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5122,7 +5192,109 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 48.26 95.25 0)
+			(at 49.53 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "6a664dfc-eaf2-4168-80d4-71ad0c2c9517")
+		)
+		(pin "1"
+			(uuid "b41fdb23-8f54-4f77-bbd8-1f138534ecc8")
+		)
+		(instances
+			(project "splited-keyboard"
+				(path "/2b3fa48f-04cc-4157-a815-e18f81ecf139"
+					(reference "D17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_Kiboar:Placeholder_Switch")
+		(at 82.55 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5d3d9e73-9d07-4a23-b713-fe81ac76c829")
+		(property "Reference" "SW8"
+			(at 82.55 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Switch"
+			(at 82.55 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+			(at 82.55 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 82.55 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 82.55 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Author" "Raul Mora"
+			(at 82.55 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" "MIT"
+			(at 82.55 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5149,7 +5321,7 @@
 	)
 	(symbol
 		(lib_id "Kiboar:Placeholder_Diode")
-		(at 72.39 81.28 90)
+		(at 106.68 81.28 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5160,7 +5332,7 @@
 		(fields_autoplaced yes)
 		(uuid "60c7824e-0434-400f-b820-e3899fef1248")
 		(property "Reference" "D6"
-			(at 74.93 80.0099 90)
+			(at 109.22 80.0099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5171,7 +5343,7 @@
 			)
 		)
 		(property "Value" "Diode"
-			(at 74.93 82.5499 90)
+			(at 109.22 82.5499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5182,7 +5354,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Kiboar_Diode:Diode_DO-35"
-			(at 72.39 81.28 0)
+			(at 106.68 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5193,7 +5365,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 81.28 0)
+			(at 106.68 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5204,7 +5376,7 @@
 			)
 		)
 		(property "Description" "1N4148 (DO-35) or 1N4148W (SOD-123)"
-			(at 66.802 80.772 0)
+			(at 101.092 80.772 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5215,7 +5387,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 69.088 77.724 0)
+			(at 103.378 77.724 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5226,7 +5398,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 64.77 81.28 0)
+			(at 99.06 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5237,7 +5409,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 72.39 81.28 0)
+			(at 106.68 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5248,7 +5420,7 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 72.39 81.28 0)
+			(at 106.68 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5274,8 +5446,8 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_Kiboar:Placeholder_Switch")
-		(at 67.31 60.96 0)
+		(lib_id "Kiboar:Placeholder_Diode")
+		(at 143.51 116.84 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5284,29 +5456,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "6365de2c-a196-4444-8a1e-c8eefd395f8d")
-		(property "Reference" "SW3"
-			(at 67.31 53.34 0)
+		(uuid "60ca39fd-0b57-48da-a681-5df556a57d57")
+		(property "Reference" "D20"
+			(at 146.05 115.5699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "Switch"
-			(at 67.31 55.88 0)
+		(property "Value" "Diode"
+			(at 146.05 118.1099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 67.31 55.88 0)
+		(property "Footprint" "PCM_Kiboar_Diode:Diode_DO-35"
+			(at 143.51 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5317,7 +5491,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 55.88 0)
+			(at 143.51 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5327,8 +5501,30 @@
 				)
 			)
 		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 67.31 60.96 0)
+		(property "Description" "1N4148 (DO-35) or 1N4148W (SOD-123)"
+			(at 137.922 116.332 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 140.208 113.284 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 135.89 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5339,7 +5535,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 67.31 60.96 0)
+			(at 143.51 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5350,7 +5546,109 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 67.31 60.96 0)
+			(at 143.51 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "efd1ea62-566d-46e4-866d-8b082c4efa1a")
+		)
+		(pin "1"
+			(uuid "30c6d5e5-0617-410a-9ae1-2320aa979b17")
+		)
+		(instances
+			(project "splited-keyboard"
+				(path "/2b3fa48f-04cc-4157-a815-e18f81ecf139"
+					(reference "D20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_Kiboar:Placeholder_Switch")
+		(at 101.6 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6365de2c-a196-4444-8a1e-c8eefd395f8d")
+		(property "Reference" "SW3"
+			(at 101.6 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Switch"
+			(at 101.6 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+			(at 101.6 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 101.6 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Author" "Raul Mora"
+			(at 101.6 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" "MIT"
+			(at 101.6 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5377,7 +5675,7 @@
 	)
 	(symbol
 		(lib_id "Kiboar:Placeholder_Diode")
-		(at 34.29 81.28 90)
+		(at 68.58 81.28 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5388,7 +5686,7 @@
 		(fields_autoplaced yes)
 		(uuid "695c7547-205f-4deb-9229-65f9dd735c55")
 		(property "Reference" "D4"
-			(at 36.83 80.0099 90)
+			(at 71.12 80.0099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5399,7 +5697,7 @@
 			)
 		)
 		(property "Value" "Diode"
-			(at 36.83 82.5499 90)
+			(at 71.12 82.5499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5410,7 +5708,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Kiboar_Diode:Diode_DO-35"
-			(at 34.29 81.28 0)
+			(at 68.58 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5421,7 +5719,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 34.29 81.28 0)
+			(at 68.58 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5432,7 +5730,7 @@
 			)
 		)
 		(property "Description" "1N4148 (DO-35) or 1N4148W (SOD-123)"
-			(at 28.702 80.772 0)
+			(at 62.992 80.772 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5443,7 +5741,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 30.988 77.724 0)
+			(at 65.278 77.724 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5454,7 +5752,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 26.67 81.28 0)
+			(at 60.96 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5465,7 +5763,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 34.29 81.28 0)
+			(at 68.58 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5476,7 +5774,7 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 34.29 81.28 0)
+			(at 68.58 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5503,7 +5801,7 @@
 	)
 	(symbol
 		(lib_id "Kiboar:Placeholder_Diode")
-		(at 53.34 99.06 90)
+		(at 87.63 99.06 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5514,7 +5812,7 @@
 		(fields_autoplaced yes)
 		(uuid "7e86c6dc-b5ad-4c9d-a1c7-b47b94846866")
 		(property "Reference" "D8"
-			(at 55.88 97.7899 90)
+			(at 90.17 97.7899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5525,7 +5823,7 @@
 			)
 		)
 		(property "Value" "Diode"
-			(at 55.88 100.3299 90)
+			(at 90.17 100.3299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5536,7 +5834,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Kiboar_Diode:Diode_DO-35"
-			(at 53.34 99.06 0)
+			(at 87.63 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5547,7 +5845,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 53.34 99.06 0)
+			(at 87.63 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5558,7 +5856,7 @@
 			)
 		)
 		(property "Description" "1N4148 (DO-35) or 1N4148W (SOD-123)"
-			(at 47.752 98.552 0)
+			(at 82.042 98.552 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5569,7 +5867,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 50.038 95.504 0)
+			(at 84.328 95.504 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5580,7 +5878,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 45.72 99.06 0)
+			(at 80.01 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5591,7 +5889,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 53.34 99.06 0)
+			(at 87.63 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5602,7 +5900,7 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 53.34 99.06 0)
+			(at 87.63 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5628,8 +5926,8 @@
 		)
 	)
 	(symbol
-		(lib_id "PCM_Kiboar:Placeholder_Switch")
-		(at 85.09 95.25 0)
+		(lib_id "Kiboar:Placeholder_Diode")
+		(at 49.53 99.06 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5638,29 +5936,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "97576ae6-19f7-48c8-b899-dda10246acde")
-		(property "Reference" "SW12"
-			(at 85.09 87.63 0)
+		(uuid "8e588d5a-90d3-4b46-a456-6398981f5338")
+		(property "Reference" "D18"
+			(at 52.07 97.7899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Value" "Switch"
-			(at 85.09 90.17 0)
+		(property "Value" "Diode"
+			(at 52.07 100.3299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
-		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 85.09 90.17 0)
+		(property "Footprint" "PCM_Kiboar_Diode:Diode_DO-35"
+			(at 49.53 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5671,7 +5971,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 90.17 0)
+			(at 49.53 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5681,8 +5981,30 @@
 				)
 			)
 		)
-		(property "Description" "Push button switch, generic, two pins"
-			(at 85.09 95.25 0)
+		(property "Description" "1N4148 (DO-35) or 1N4148W (SOD-123)"
+			(at 43.942 98.552 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 46.228 95.504 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 41.91 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5693,7 +6015,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 85.09 95.25 0)
+			(at 49.53 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5704,7 +6026,109 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 85.09 95.25 0)
+			(at 49.53 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "93c7d2ab-98a8-486d-a612-e6cf86d84e30")
+		)
+		(pin "1"
+			(uuid "a5a7e8ea-e143-4020-af8b-aca8f5525e8a")
+		)
+		(instances
+			(project "splited-keyboard"
+				(path "/2b3fa48f-04cc-4157-a815-e18f81ecf139"
+					(reference "D18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_Kiboar:Placeholder_Switch")
+		(at 119.38 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "97576ae6-19f7-48c8-b899-dda10246acde")
+		(property "Reference" "SW12"
+			(at 119.38 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Switch"
+			(at 119.38 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+			(at 119.38 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 119.38 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 119.38 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Author" "Raul Mora"
+			(at 119.38 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" "MIT"
+			(at 119.38 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5731,7 +6155,7 @@
 	)
 	(symbol
 		(lib_id "PCM_Kiboar:Placeholder_Switch")
-		(at 67.31 77.47 0)
+		(at 101.6 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5742,7 +6166,7 @@
 		(fields_autoplaced yes)
 		(uuid "97647962-6485-470f-9c74-c3bc26d40e6e")
 		(property "Reference" "SW6"
-			(at 67.31 69.85 0)
+			(at 101.6 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5752,7 +6176,7 @@
 			)
 		)
 		(property "Value" "Switch"
-			(at 67.31 72.39 0)
+			(at 101.6 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5762,7 +6186,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 67.31 72.39 0)
+			(at 101.6 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5773,7 +6197,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 72.39 0)
+			(at 101.6 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5784,7 +6208,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 67.31 77.47 0)
+			(at 101.6 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5795,7 +6219,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 67.31 77.47 0)
+			(at 101.6 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5806,7 +6230,7 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 67.31 77.47 0)
+			(at 101.6 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5833,7 +6257,7 @@
 	)
 	(symbol
 		(lib_id "PCM_Kiboar:MCU_RP2040-PLUS-WAVESHARE")
-		(at 143.51 82.55 0)
+		(at 177.8 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5844,7 +6268,7 @@
 		(fields_autoplaced yes)
 		(uuid "9a92322e-b94c-4698-a956-525a4ce8b94f")
 		(property "Reference" "U1"
-			(at 143.51 50.8 0)
+			(at 177.8 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5854,7 +6278,7 @@
 			)
 		)
 		(property "Value" "MCU_RP2040-PLUS-WAVESHARE"
-			(at 143.51 53.34 0)
+			(at 177.8 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5864,7 +6288,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Kiboar_DevBoard:RP2040-LCD-0.96 Wavesharekicad_mod"
-			(at 143.51 82.55 0)
+			(at 177.8 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5875,7 +6299,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 143.51 82.55 0)
+			(at 177.8 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5886,7 +6310,7 @@
 			)
 		)
 		(property "Description" "Waveshare RP2040-Plus board"
-			(at 143.51 82.55 0)
+			(at 177.8 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5897,7 +6321,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 143.51 82.55 0)
+			(at 177.8 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5908,7 +6332,7 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 143.51 82.55 0)
+			(at 177.8 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6049,7 +6473,7 @@
 	)
 	(symbol
 		(lib_id "PCM_Kiboar:Placeholder_Switch")
-		(at 29.21 77.47 0)
+		(at 63.5 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6060,7 +6484,7 @@
 		(fields_autoplaced yes)
 		(uuid "a270cf9a-b4c6-4c87-9dcf-8b4e1f11cc46")
 		(property "Reference" "SW4"
-			(at 29.21 69.85 0)
+			(at 63.5 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6070,7 +6494,7 @@
 			)
 		)
 		(property "Value" "Switch"
-			(at 29.21 72.39 0)
+			(at 63.5 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6080,7 +6504,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 29.21 72.39 0)
+			(at 63.5 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6091,7 +6515,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 29.21 72.39 0)
+			(at 63.5 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6102,7 +6526,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 29.21 77.47 0)
+			(at 63.5 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6113,7 +6537,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 29.21 77.47 0)
+			(at 63.5 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6124,7 +6548,7 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 29.21 77.47 0)
+			(at 63.5 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6151,7 +6575,7 @@
 	)
 	(symbol
 		(lib_id "Kiboar:Placeholder_Diode")
-		(at 34.29 64.77 90)
+		(at 68.58 64.77 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6162,7 +6586,7 @@
 		(fields_autoplaced yes)
 		(uuid "a4743854-b7f9-4807-997d-0c218b12163e")
 		(property "Reference" "D1"
-			(at 36.83 63.4999 90)
+			(at 71.12 63.4999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6173,7 +6597,7 @@
 			)
 		)
 		(property "Value" "Diode"
-			(at 36.83 66.0399 90)
+			(at 71.12 66.0399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6184,7 +6608,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Kiboar_Diode:Diode_DO-35"
-			(at 34.29 64.77 0)
+			(at 68.58 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6195,7 +6619,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 34.29 64.77 0)
+			(at 68.58 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6206,7 +6630,7 @@
 			)
 		)
 		(property "Description" "1N4148 (DO-35) or 1N4148W (SOD-123)"
-			(at 28.702 64.262 0)
+			(at 62.992 64.262 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6217,7 +6641,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 30.988 61.214 0)
+			(at 65.278 61.214 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6228,7 +6652,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 26.67 64.77 0)
+			(at 60.96 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6239,7 +6663,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 34.29 64.77 0)
+			(at 68.58 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6250,7 +6674,7 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 34.29 64.77 0)
+			(at 68.58 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6277,7 +6701,7 @@
 	)
 	(symbol
 		(lib_id "PCM_Kiboar:Placeholder_Switch")
-		(at 48.26 77.47 0)
+		(at 82.55 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6288,7 +6712,7 @@
 		(fields_autoplaced yes)
 		(uuid "aa27ac47-efc7-4ee0-9930-5f80652622db")
 		(property "Reference" "SW5"
-			(at 48.26 69.85 0)
+			(at 82.55 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6298,7 +6722,7 @@
 			)
 		)
 		(property "Value" "Switch"
-			(at 48.26 72.39 0)
+			(at 82.55 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6308,7 +6732,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 48.26 72.39 0)
+			(at 82.55 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6319,7 +6743,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 72.39 0)
+			(at 82.55 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6330,7 +6754,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 48.26 77.47 0)
+			(at 82.55 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6341,7 +6765,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 48.26 77.47 0)
+			(at 82.55 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6352,7 +6776,7 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 48.26 77.47 0)
+			(at 82.55 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6379,7 +6803,7 @@
 	)
 	(symbol
 		(lib_id "PCM_Kiboar:Placeholder_Switch")
-		(at 48.26 60.96 0)
+		(at 82.55 60.96 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6390,7 +6814,7 @@
 		(fields_autoplaced yes)
 		(uuid "aeb55c16-f4bc-47d3-a103-f4fd96d51714")
 		(property "Reference" "SW2"
-			(at 48.26 53.34 0)
+			(at 82.55 53.34 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6400,7 +6824,7 @@
 			)
 		)
 		(property "Value" "Switch"
-			(at 48.26 55.88 0)
+			(at 82.55 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6410,7 +6834,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 48.26 55.88 0)
+			(at 82.55 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6421,7 +6845,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 48.26 55.88 0)
+			(at 82.55 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6432,7 +6856,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 48.26 60.96 0)
+			(at 82.55 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6443,7 +6867,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 48.26 60.96 0)
+			(at 82.55 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6454,7 +6878,7 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 48.26 60.96 0)
+			(at 82.55 60.96 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6481,7 +6905,7 @@
 	)
 	(symbol
 		(lib_id "Kiboar:Placeholder_Diode")
-		(at 53.34 64.77 90)
+		(at 87.63 64.77 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6492,7 +6916,7 @@
 		(fields_autoplaced yes)
 		(uuid "b9343a3f-fbd3-40d7-a683-8d760992af76")
 		(property "Reference" "D2"
-			(at 55.88 63.4999 90)
+			(at 90.17 63.4999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6503,7 +6927,7 @@
 			)
 		)
 		(property "Value" "Diode"
-			(at 55.88 66.0399 90)
+			(at 90.17 66.0399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6514,7 +6938,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Kiboar_Diode:Diode_DO-35"
-			(at 53.34 64.77 0)
+			(at 87.63 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6525,7 +6949,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 53.34 64.77 0)
+			(at 87.63 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6536,7 +6960,7 @@
 			)
 		)
 		(property "Description" "1N4148 (DO-35) or 1N4148W (SOD-123)"
-			(at 47.752 64.262 0)
+			(at 82.042 64.262 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6547,7 +6971,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 50.038 61.214 0)
+			(at 84.328 61.214 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6558,7 +6982,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 45.72 64.77 0)
+			(at 80.01 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6569,7 +6993,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 53.34 64.77 0)
+			(at 87.63 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6580,7 +7004,7 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 53.34 64.77 0)
+			(at 87.63 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6607,7 +7031,7 @@
 	)
 	(symbol
 		(lib_id "Kiboar:Placeholder_Diode")
-		(at 34.29 99.06 90)
+		(at 68.58 99.06 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6618,7 +7042,7 @@
 		(fields_autoplaced yes)
 		(uuid "bb9e9b2b-4dd8-47f0-a90f-851688fcf693")
 		(property "Reference" "D7"
-			(at 36.83 97.7899 90)
+			(at 71.12 97.7899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6629,7 +7053,7 @@
 			)
 		)
 		(property "Value" "Diode"
-			(at 36.83 100.3299 90)
+			(at 71.12 100.3299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6640,7 +7064,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Kiboar_Diode:Diode_DO-35"
-			(at 34.29 99.06 0)
+			(at 68.58 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6651,7 +7075,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 34.29 99.06 0)
+			(at 68.58 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6662,7 +7086,7 @@
 			)
 		)
 		(property "Description" "1N4148 (DO-35) or 1N4148W (SOD-123)"
-			(at 28.702 98.552 0)
+			(at 62.992 98.552 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6673,7 +7097,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 30.988 95.504 0)
+			(at 65.278 95.504 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6684,7 +7108,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 26.67 99.06 0)
+			(at 60.96 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6695,7 +7119,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 34.29 99.06 0)
+			(at 68.58 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6706,7 +7130,7 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 34.29 99.06 0)
+			(at 68.58 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6733,7 +7157,7 @@
 	)
 	(symbol
 		(lib_id "PCM_Kiboar:Placeholder_Switch")
-		(at 104.14 77.47 0)
+		(at 138.43 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6744,7 +7168,7 @@
 		(fields_autoplaced yes)
 		(uuid "c2cbc276-33ad-4a55-8ae6-a56b23eedeb3")
 		(property "Reference" "SW14"
-			(at 104.14 69.85 0)
+			(at 138.43 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6754,7 +7178,7 @@
 			)
 		)
 		(property "Value" "Switch"
-			(at 104.14 72.39 0)
+			(at 138.43 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6764,7 +7188,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 104.14 72.39 0)
+			(at 138.43 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6775,7 +7199,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 104.14 72.39 0)
+			(at 138.43 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6786,7 +7210,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 104.14 77.47 0)
+			(at 138.43 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6797,7 +7221,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 104.14 77.47 0)
+			(at 138.43 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6808,7 +7232,7 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 104.14 77.47 0)
+			(at 138.43 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6835,7 +7259,7 @@
 	)
 	(symbol
 		(lib_id "PCM_Kiboar:Placeholder_Switch")
-		(at 85.09 77.47 0)
+		(at 119.38 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6846,7 +7270,7 @@
 		(fields_autoplaced yes)
 		(uuid "c53776e2-36d3-41b1-8dae-8c081755f580")
 		(property "Reference" "SW11"
-			(at 85.09 69.85 0)
+			(at 119.38 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6856,7 +7280,7 @@
 			)
 		)
 		(property "Value" "Switch"
-			(at 85.09 72.39 0)
+			(at 119.38 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6866,7 +7290,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 85.09 72.39 0)
+			(at 119.38 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6877,7 +7301,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 85.09 72.39 0)
+			(at 119.38 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6888,7 +7312,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 85.09 77.47 0)
+			(at 119.38 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6899,7 +7323,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 85.09 77.47 0)
+			(at 119.38 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6910,7 +7334,7 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 85.09 77.47 0)
+			(at 119.38 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6936,8 +7360,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Kiboar:Placeholder_Diode")
-		(at 90.17 99.06 90)
+		(lib_id "PCM_Kiboar:Placeholder_Switch")
+		(at 138.43 113.03 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6946,31 +7370,29 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "d56cde2c-62bf-4bcc-bb12-b9dfa258996e")
-		(property "Reference" "D12"
-			(at 92.71 97.7899 90)
+		(uuid "c5a7696d-f2f6-4a3c-9f65-43c98b2aea48")
+		(property "Reference" "SW20"
+			(at 138.43 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Value" "Diode"
-			(at 92.71 100.3299 90)
+		(property "Value" "Switch"
+			(at 138.43 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
 			)
 		)
-		(property "Footprint" "PCM_Kiboar_Diode:Diode_DO-35"
-			(at 90.17 99.06 0)
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+			(at 138.43 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6981,7 +7403,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.17 99.06 0)
+			(at 138.43 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6991,30 +7413,8 @@
 				)
 			)
 		)
-		(property "Description" "1N4148 (DO-35) or 1N4148W (SOD-123)"
-			(at 84.582 98.552 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "D"
-			(at 86.868 95.504 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=K 2=A"
-			(at 82.55 99.06 0)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 138.43 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7025,7 +7425,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 90.17 99.06 0)
+			(at 138.43 113.03 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7036,7 +7436,235 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 90.17 99.06 0)
+			(at 138.43 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cb18ba8f-3b3c-4a54-9cff-c6e570335a54")
+		)
+		(pin "2"
+			(uuid "606cb041-0f4b-45b9-8fcc-dd4372ebfc41")
+		)
+		(instances
+			(project "splited-keyboard"
+				(path "/2b3fa48f-04cc-4157-a815-e18f81ecf139"
+					(reference "SW20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_Kiboar:Placeholder_Switch")
+		(at 44.45 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c7dcb61d-97cd-43f8-b074-46576bb0d1ff")
+		(property "Reference" "SW18"
+			(at 44.45 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Switch"
+			(at 44.45 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
+			(at 44.45 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 44.45 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 44.45 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Author" "Raul Mora"
+			(at 44.45 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" "MIT"
+			(at 44.45 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "133859f4-e005-40ff-9a29-93414de0317c")
+		)
+		(pin "2"
+			(uuid "9c2c691b-c1ee-44cb-81fc-bdf56a1d2c71")
+		)
+		(instances
+			(project "splited-keyboard"
+				(path "/2b3fa48f-04cc-4157-a815-e18f81ecf139"
+					(reference "SW18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Kiboar:Placeholder_Diode")
+		(at 124.46 99.06 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d56cde2c-62bf-4bcc-bb12-b9dfa258996e")
+		(property "Reference" "D12"
+			(at 127 97.7899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Diode"
+			(at 127 100.3299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "PCM_Kiboar_Diode:Diode_DO-35"
+			(at 124.46 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "1N4148 (DO-35) or 1N4148W (SOD-123)"
+			(at 118.872 98.552 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 121.158 95.504 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 116.84 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Author" "Raul Mora"
+			(at 124.46 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "License" "MIT"
+			(at 124.46 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7063,7 +7691,7 @@
 	)
 	(symbol
 		(lib_id "Kiboar:Placeholder_Diode")
-		(at 72.39 64.77 90)
+		(at 106.68 64.77 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7074,7 +7702,7 @@
 		(fields_autoplaced yes)
 		(uuid "d8b1b49d-3052-4b18-b8f9-2d2103b8a782")
 		(property "Reference" "D3"
-			(at 74.93 63.4999 90)
+			(at 109.22 63.4999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7085,7 +7713,7 @@
 			)
 		)
 		(property "Value" "Diode"
-			(at 74.93 66.0399 90)
+			(at 109.22 66.0399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7096,7 +7724,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Kiboar_Diode:Diode_DO-35"
-			(at 72.39 64.77 0)
+			(at 106.68 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7107,7 +7735,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 72.39 64.77 0)
+			(at 106.68 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7118,7 +7746,7 @@
 			)
 		)
 		(property "Description" "1N4148 (DO-35) or 1N4148W (SOD-123)"
-			(at 66.802 64.262 0)
+			(at 101.092 64.262 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7129,7 +7757,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 69.088 61.214 0)
+			(at 103.378 61.214 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7140,7 +7768,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 64.77 64.77 0)
+			(at 99.06 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7151,7 +7779,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 72.39 64.77 0)
+			(at 106.68 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7162,7 +7790,7 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 72.39 64.77 0)
+			(at 106.68 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7189,7 +7817,7 @@
 	)
 	(symbol
 		(lib_id "PCM_Kiboar:Placeholder_Switch")
-		(at 67.31 95.25 0)
+		(at 101.6 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7200,7 +7828,7 @@
 		(fields_autoplaced yes)
 		(uuid "e89c83bf-0fd3-4bd9-a00e-542d9caffda1")
 		(property "Reference" "SW9"
-			(at 67.31 87.63 0)
+			(at 101.6 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7210,7 +7838,7 @@
 			)
 		)
 		(property "Value" "Switch"
-			(at 67.31 90.17 0)
+			(at 101.6 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7220,7 +7848,7 @@
 			)
 		)
 		(property "Footprint" "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
-			(at 67.31 90.17 0)
+			(at 101.6 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7231,7 +7859,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 67.31 90.17 0)
+			(at 101.6 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7242,7 +7870,7 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
-			(at 67.31 95.25 0)
+			(at 101.6 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7253,7 +7881,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 67.31 95.25 0)
+			(at 101.6 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7264,7 +7892,7 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 67.31 95.25 0)
+			(at 101.6 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7291,7 +7919,7 @@
 	)
 	(symbol
 		(lib_id "Kiboar:Placeholder_Diode")
-		(at 90.17 81.28 90)
+		(at 124.46 81.28 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7302,7 +7930,7 @@
 		(fields_autoplaced yes)
 		(uuid "f0cf0d00-d2c4-43bf-ad94-b5b5b751afbf")
 		(property "Reference" "D11"
-			(at 92.71 80.0099 90)
+			(at 127 80.0099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7313,7 +7941,7 @@
 			)
 		)
 		(property "Value" "Diode"
-			(at 92.71 82.5499 90)
+			(at 127 82.5499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7324,7 +7952,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Kiboar_Diode:Diode_DO-35"
-			(at 90.17 81.28 0)
+			(at 124.46 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7335,7 +7963,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.17 81.28 0)
+			(at 124.46 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7346,7 +7974,7 @@
 			)
 		)
 		(property "Description" "1N4148 (DO-35) or 1N4148W (SOD-123)"
-			(at 84.582 80.772 0)
+			(at 118.872 80.772 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7357,7 +7985,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 86.868 77.724 0)
+			(at 121.158 77.724 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7368,7 +7996,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 82.55 81.28 0)
+			(at 116.84 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7379,7 +8007,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 90.17 81.28 0)
+			(at 124.46 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7390,7 +8018,7 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 90.17 81.28 0)
+			(at 124.46 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7417,7 +8045,7 @@
 	)
 	(symbol
 		(lib_id "Kiboar:Placeholder_Diode")
-		(at 109.22 81.28 90)
+		(at 143.51 81.28 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7428,7 +8056,7 @@
 		(fields_autoplaced yes)
 		(uuid "f56f8f82-ae17-404b-aeee-dc6d5db5efc0")
 		(property "Reference" "D14"
-			(at 111.76 80.0099 90)
+			(at 146.05 80.0099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7439,7 +8067,7 @@
 			)
 		)
 		(property "Value" "Diode"
-			(at 111.76 82.5499 90)
+			(at 146.05 82.5499 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7450,7 +8078,7 @@
 			)
 		)
 		(property "Footprint" "PCM_Kiboar_Diode:Diode_DO-35"
-			(at 109.22 81.28 0)
+			(at 143.51 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7461,7 +8089,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 81.28 0)
+			(at 143.51 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7472,7 +8100,7 @@
 			)
 		)
 		(property "Description" "1N4148 (DO-35) or 1N4148W (SOD-123)"
-			(at 103.632 80.772 0)
+			(at 137.922 80.772 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7483,7 +8111,7 @@
 			)
 		)
 		(property "Sim.Device" "D"
-			(at 105.918 77.724 0)
+			(at 140.208 77.724 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7494,7 +8122,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 101.6 81.28 0)
+			(at 135.89 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7505,7 +8133,7 @@
 			)
 		)
 		(property "Author" "Raul Mora"
-			(at 109.22 81.28 0)
+			(at 143.51 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7516,7 +8144,7 @@
 			)
 		)
 		(property "License" "MIT"
-			(at 109.22 81.28 0)
+			(at 143.51 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
